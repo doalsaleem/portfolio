@@ -30,17 +30,25 @@
    "ar": "[قصتك الكاملة]"
   },
   "badge": {
-   "en": "[Availability]",
-   "ar": "[حالة التوفر]"
+   "en": "Open to work",
+   "ar": "متاحة للعمل"
   },
   "pills": [
    {
     "en": "UX/UI Designer",
-    "ar": "مصمم UX/UI"
+    "ar": "مصممة تجربة وواجهات المستخدم"
    },
    {
-    "en": "[Location]",
-    "ar": "[الموقع]"
+    "en": "Digital Standards & Quality",
+    "ar": "معايير وجودة المنصات الرقمية"
+   },
+   {
+    "en": "UX Research & Analysis",
+    "ar": "أبحاث وتحليل تجربة المستخدم"
+   },
+   {
+    "en": "Digital Product Designer",
+    "ar": "مصممة المنتجات الرقمية"
    }
   ],
   "workIntro": {
