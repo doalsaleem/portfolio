@@ -10,23 +10,23 @@
  },
  "site": {
   "name": {
-   "en": "[Your Name]",
-   "ar": "[اسمك]"
+   "en": "DONA",
+   "ar": "دُنا"
   },
   "hello": {
-   "en": "Hello, I’m [Name]",
-   "ar": "مرحبًا، أنا [اسمك]"
+   "en": "Hello, I’m DONA",
+   "ar": "حياك الله، معك دُنا "
   },
   "role": {
-   "en": "UX/UI Designer & Digital Experience Specialist",
-   "ar": "مصمم تجربة وواجهة المستخدم وأخصائي التجارب الرقمية"
+   "en": "User Experience & Digital Product Design Specialist",
+   "ar": "أخصائية تجربة المستخدم وتصميم المنتجات الرقمية"
   },
   "about": {
-   "en": "[Short introduction about you]",
-   "ar": "[نبذة قصيرة عنك]"
+   "en": "a UX & Digital Experience Specialist based in Saudi Arabia. My work focuses on evaluating and improving digital products and platforms, combining user experience analysis, interface reviews, and digital standards assessment. I identify experience gaps, analyze findings, and oversee improvement efforts alongside cross-functional teams. I'm particularly interested in how thoughtful design, consistent digital experiences, and attention to detail can contribute to better products and more meaningful user journeys.",
+   "ar": "أعمل في مجال تجربة المستخدم والتجربة الرقمية، وأهتم بتطوير وتحسين المنتجات والمنصات الرقمية من منظور المستخدم. تجمع خبرتي بين تقييم التجارب الرقمية، وتحليل واجهات المستخدم والخدمات، ومراجعة مدى توافق المنصات مع معايير كود المنصات. أعمل على رصد الفجوات، وتحليل النتائج، ومتابعة تنفيذ التحسينات بالتنسيق مع الفرق المعنية، بهدف الارتقاء بجودة المنتجات الرقمية ورفع مستوى نضج التجربة الرقمية. أؤمن أن التجربة الجيدة لا تقتصر على تصميم واجهة جميلة، بل تبدأ من فهم المنتج وتفاصيله وتنتهي بتجربة تلبي احتياجات المستخدم."
   },
   "story": {
-   "en": "[Your full story]",
+   "en": "[Your full story] ل",
    "ar": "[قصتك الكاملة]"
   },
   "badge": {
