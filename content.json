@@ -1748,12 +1748,12 @@
      "ar": "نادي قوقل الجامعي"
     },
     "role": {
-     "en": "Member",
-     "ar": "عضو"
+     "en": "Member & Volunteer",
+     "ar": "عضوة ومتطوعة"
     },
     "text": {
-     "en": "- Participated in university club activities and technology-related events.\n- Explored emerging technologies and developments in the tech field.",
-     "ar": "- المشاركة في أنشطة النادي والفعاليات التقنية داخل الجامعة.\n- الاطلاع على التقنيات والممارسات الحديثة في المجال التقني."
+     "en": "Participated in technology-related club activities and volunteering initiatives, including school visits and delivering talks and workshops to introduce students to computer science and technology.",
+     "ar": "المشاركة في أنشطة النادي التقنية والمبادرات التطوعية، ومن بينها زيارة المدارس وتقديم محاضرات وورش عمل لتعريف الطلاب بعلوم الحاسب والتخصصات التقنية وتبسيط مفاهيمها."
     },
     "tags": [
      {
