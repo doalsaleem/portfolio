@@ -1786,29 +1786,16 @@
     },
     "tags": [
      {
-      "en": "[Tag]",
-      "ar": "[وسم]"
-     }
-    ]
-   },
-   {
-    "icon": "✦",
-    "title": {
-     "en": "[Community]",
-     "ar": "[المجتمع]"
-    },
-    "role": {
-     "en": "[Your role]",
-     "ar": "[دورك]"
-    },
-    "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
-    },
-    "tags": [
+      "en": "Innovation",
+      "ar": "الابتكار"
+     },
      {
-      "en": "[Tag]",
-      "ar": "[وسم]"
+      "en": "Data",
+      "ar": "البيانات"
+     },
+     {
+      "en": "Problem Solving",
+      "ar": "حل المشكلات"
      }
     ]
    },
