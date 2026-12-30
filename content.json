@@ -809,52 +809,52 @@
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
-      "en": "[My role heading]",
-      "ar": "[عنوان: دوري ومسؤولياتي]"
+      "en": "UX/UI Designer",
+      "ar": "مصممة تجربة وواجهات المستخدم"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "",
+      "ar": ""
      },
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Structured page content and organized the information hierarchy.",
+        "ar": "تنظيم محتوى الصفحة وتخطيط أقسامها وتسلسل عرض المعلومات."
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Designed responsive interfaces for web and mobile.",
+        "ar": "تصميم واجهات متجاوبة لنسختي الويب والجوال."
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Designed participation, registration, and team-finding pathways.",
+        "ar": "تصميم مسارات المشاركة والتسجيل والبحث عن فريق"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Developed the visual direction and hierarchy to highlight key information, prizes, and calls to action.",
+        "ar": "تطوير التوجه البصري والتسلسل الهرمي لإبراز المعلومات والجوائز ودعوات التسجيل."
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       }
      ],
