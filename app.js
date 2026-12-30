@@ -1,6 +1,7 @@
 (async()=>{
 const C=location.protocol=='file:'?window.CONTENT:await (await fetch('content.json',{cache:'no-store'})).json(),S=C.site,P=C.projects,page=document.body.dataset.page;
 C.aboutPage?.facts?.forEach(f=>{if(['Degree','GPA'].includes(f.label.en))f.label={en:'Major',ar:'التخصص'}});
+upgrade(C);
 let lang='en';try{lang=localStorage.lang||'en'}catch{}
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 const L=v=>esc(v&&typeof v=='object'?v[lang]||v.en:v),U=k=>L(C.ui[k]),arw='<b class="arw">→</b>';
@@ -8,17 +9,26 @@ for(const k in C.theme)document.documentElement.style.setProperty('--'+k,C.theme
 const ic=v=>/\.(png|jpe?g|gif|webp|svg)$/i.test(v)?`<img src="${esc(v)}" alt="">`:esc(v);
 const dl='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>';
 const url=p=>'project.html?id='+encodeURIComponent(p.id);
-const vis=(p,i)=>`<div class="vis" style="--h:${i*47%160-60}deg">${p.image?`<img src="${esc(p.image)}" alt="">`:`<span>${ic(p.icon)}</span>`}</div>`;
+const vis=(p,i)=>p.image?`<div class="vis has"><img data-trim src="${esc(p.image)}" alt=""></div>`:`<div class="vis" style="--h:${i*47%160-60}deg"><span>${ic(p.icon)}</span></div>`;
 const face=`<div class="disc">${S.photo?`<img src="${esc(S.photo)}" alt="">`:'✦'}</div>`;
 const pills=`<div class="pills">${S.pills.map(x=>`<span class="pill">${L(x)}</span>`).join('')}</div>`;
 const about=(body,btn)=>`<section class="glass lift about">${face}<div><span class="eye">● ${L(S.badge)}</span><h2>${U('aboutMe')}</h2><p>${L(body)}</p>${pills}${btn?`<a class="btn" href="about.html">${U('story')} ${arw}</a>`:''}</div></section>`;
-const card=(p,i)=>`<a class="card ${i?'':'big'}" href="${url(p)}"><span class="eye">${i?'':U('featured')+' · '}${String(i+1).padStart(2,'0')}</span>${vis(p,i)}<div><h3>${L(p.title)}</h3><p>${L(p.summary)}</p></div><div class="foot"><span class="pill">${L(p.tag)}</span><span class="go"><b class="arw">→</b></span></div></a>`;
+const hasSec=s=>filled(s.text)||s.images.some(m=>m.src)||s.items.some(x=>filled(x.text));
+const num=i=>String(i+1).padStart(2,'0'),link=v=>esc(/^https?:/.test(v)?v:'https://'+v);
+const proto=p=>{const t=lang=='ar'?'البروتوتايب':'See prototype';return p.prototype?`<a class="btn ghost" href="${link(p.prototype)}" target="_blank" rel="noopener">${t}</a>`:`<span class="btn ghost off" aria-disabled="true">${t}</span>`};
+const card=(p,i)=>`<article class="card row"><div><span class="eye">${num(i)} · ${L(p.tag)}</span><h3>${L(p.title)}</h3><p>${L(p.summary)}</p><div class="btns"><a class="btn" href="${url(p)}">${lang=='ar'?'دراسة الحالة':'Case study'}</a>${proto(p)}</div></div><a href="${url(p)}" tabindex="-1">${vis(p,i)}</a></article>`;
 const cards=(a,cls,n)=>`<div class="grid ${cls}">${a.map((x,i)=>`<div class="glass lift">${n?`<span class="eye">${i+1}</span>`:''}<h3>${L(x.title)}</h3><p>${L(x.text)}</p></div>`).join('')}</div>`;
-const section=s=>{const h=`<span class="eye">— ${L(s.label)}</span><h2>${L(s.title)}</h2>`,t=`<p>${L(s.text)}</p>`;
- const imgs=s.images.length?`<div class="grid">${s.images.map(m=>`<figure class="glass"><img src="${esc(m.src)}" alt="${L(m.caption)}"><p>${L(m.caption)}</p></figure>`).join('')}</div>`:'';
- const body={overview:()=>h+`<div class="over"><div class="glass">${t}</div><div class="glass meta">${s.items.map(x=>`<div><span class="eye">${L(x.title)}</span><p>${L(x.text)}</p></div>`).join('')}</div></div>`,
-  outcome:()=>h+`<div class="glass outcome">${t}</div>`}[s.type];
- return `<section class="block">${body?body():h+t+cards(s.items,s.type=='pair'?'two':'four',s.type=='steps')}${imgs}</section>`};
+const section=(s,p)=>{const items=s.items.filter(x=>filled(x.text)),imgs=s.images.filter(m=>m.src);
+ if(s.type=='snapshot'){const a=s.items.map(x=>x.title.en=='Category'&&!filled(x.text)?{title:x.title,text:p.tag}:x).filter(x=>filled(x.text));
+  return a.length?`<section class="block snap">${a.map(x=>`<div class="glass"><span class="eye">${L(x.title)}</span><p>${L(x.text)}</p></div>`).join('')}</section>`:''}
+ if(!hasSec(s))return '';
+ return `<section class="block"><h2 class="sh">${L(filled(s.title)?s.title:s.label)}</h2>${filled(s.text)?`<p class="glass story-text">${L(s.text)}</p>`:''}${items.length?cards(items,s.type=='pair'?'two':'four',s.type=='steps'):''}<div class="shots">${imgs.map(m=>`<figure><img data-trim src="${esc(m.src)}" alt="${L(m.caption)}">${filled(m.caption)?`<p>${L(m.caption)}</p>`:''}</figure>`).join('')}</div></section>`};
+const isB=s=>/before/i.test(s.title.en+s.label.en)||/قبل|السابق/.test(s.title.ar+s.label.ar),isA=s=>/after/i.test(s.title.en+s.label.en)||/بعد/.test(s.title.ar+s.label.ar);
+const compare=(b,a)=>{const T=lang=='ar'?['قبل','بعد','قبل وبعد']:['Before','After','Before & after'],col=[b,a].map(s=>s.images.filter(m=>m.src));
+ const cell=(m,k)=>m?`<figure><span class="pill">${T[k]}</span><img data-trim src="${esc(m.src)}" alt="${T[k]}"></figure>`:'<span></span>';
+ return `<section class="block"><h2 class="sh">${T[2]}</h2><div class="compare">${[b,a].map(s=>`<div>${filled(s.text)?`<p>${L(s.text)}</p>`:''}${cards(s.items.filter(x=>filled(x.text)),'')}</div>`).join('')}${Array.from({length:Math.max(col[0].length,col[1].length)},(_,i)=>cell(col[0][i],0)+cell(col[1][i],1)).join('')}</div></section>`};
+const body=p=>{const has=s=>s.images.some(m=>m.src),b=p.sections.find(s=>has(s)&&isB(s)),a=p.sections.find(s=>s!==b&&has(s)&&isA(s));let done;
+ return p.sections.map(x=>{if(a&&b&&(x===a||x===b)){if(done)return '';done=1;return compare(b,a)}return section(x,p)}).join('')};
 function story(){const A=C.aboutPage||window.ABOUT,H=A.headings,pill=x=>`<span class="pill">${L(x)}</span>`;
  const box=(c,h)=>`<div class="glass lift ${c}">${h}</div>`,sec=(k,a,c,f,top='',end='')=>a.length?`<section class="block"><h2 class="sh">${L(H[k])}</h2>${top}<div class="${c}">${a.map(f).join('')}</div>${end}</section>`:'';
  const strip=(a,f)=>a.length?`<div class="glass strip">${a.map(f).join('')}</div>`:'';
@@ -31,17 +41,23 @@ function story(){const A=C.aboutPage||window.ABOUT,H=A.headings,pill=x=>`<span c
  +sec('edu',A.education,'spine',x=>`<div><h3>${L(x.title)}</h3><small>${L(x.meta)}</small><p>${L(x.text)}</p></div>`)
  +sec('community',A.community,'grid two',x=>box('',`<span class="ico">${ic(x.icon)}</span><h3>${L(x.title)}</h3><p class="eye">${L(x.role)}</p><p>${L(x.text)}</p><div class="pills">${x.tags.map(pill).join('')}</div>`))
  +`<div class="glass langs"><div class="pills"><span class="eye">${L(H.languages||{en:'Languages',ar:'اللغات'})}</span>${A.languages.map(x=>`<span class="pill">${L(x.title)} · ${L(x.text)}</span>`).join('')}</div>${cv}</div></main>`}
+const cache={};
+async function trim(img){const u=img.getAttribute('src');try{cache[u]??=(async()=>{const im=new Image;im.src=u;await im.decode();
+ const k=Math.min(1,400/im.width),w=Math.round(im.width*k),h=Math.round(im.height*k),c=document.createElement('canvas'),x=c.getContext('2d');c.width=w;c.height=h;x.drawImage(im,0,0,w,h);
+ const d=x.getImageData(0,0,w,h).data;let l=w,t=h,r=0,b=0;for(let i=3;i<d.length;i+=4)if(d[i]>20){const X=(i>>2)%w,Y=(i>>2)/w|0;l=Math.min(l,X);r=Math.max(r,X);t=Math.min(t,Y);b=Math.max(b,Y)}
+ if(r<=l)return u;const W=(r-l+1)/k,H=(b-t+1)/k;c.width=W;c.height=H;x.drawImage(im,l/k,t/k,W,H,0,0,W,H);return c.toDataURL()})();img.onload=()=>img.closest('figure')?.classList.toggle('wide',img.naturalWidth>img.naturalHeight);img.src=await cache[u]}catch{}}
 function render(){
  document.documentElement.lang=lang;document.documentElement.dir=lang=='ar'?'rtl':'ltr';
  const i=P.findIndex(p=>p.id==new URLSearchParams(location.search).get('id')),p=P[i];
  let m;
- if(page=='home'){const hi=L(S.hello);m=`<main><header class="hero"><h1 id="top">${lang=='en'?hi.split(' ').map(w=>`<span style="display:inline">${[...w].map(c=>`<span>${c}</span>`).join('')}</span>`).join(' '):hi}</h1><p class="type">${L(S.role)}</p><a class="cue" href="#work">${U('explore')} ↓</a></header>${about(S.about,1)}<div class="head" id="work"><h2>${U('work')}</h2><p>${L(S.workIntro)}</p></div><div class="grid">${P.map(card).join('')}</div></main>`}
+ if(page=='home'){const hi=L(S.hello);m=`<main><header class="hero"><h1 id="top">${lang=='en'?hi.split(' ').map(w=>`<span style="display:inline">${[...w].map(c=>`<span>${c}</span>`).join('')}</span>`).join(' '):hi}</h1><p class="type">${L(S.role)}</p><a class="cue" href="#work">${U('explore')} ↓</a></header>${about(S.about,1)}<div class="head" id="work"><h2>${U('work')}</h2><p>${L(S.workIntro)}</p></div><div class="rows">${P.map(card).join('')}</div></main>`}
  else if(page=='about')m=story();
  else if(!p)m='<main><header class="hero"><h1>404</h1><a class="btn" href="index.html">←</a></header></main>';
  else{const a=P[(i-1+P.length)%P.length],b=P[(i+1)%P.length];
-  m=`<main class="case"><header class="phero"><div><a class="crumb" href="index.html#work"><b class="arw">←</b> ${U('work')}</a><div class="pills"><span class="pill">${String(i+1).padStart(2,'0')}</span><span class="pill">${L(p.tag)}</span></div><h1>${L(p.title)}</h1><p>${L(p.summary)}</p></div>${vis(p,i)}</header>${p.sections.map(section).join('')}<div class="next">${[[a,'prev'],[b,'next']].map(([q,k])=>`<a class="card" href="${url(q)}"><span class="eye">${U(k)}</span><h3>${L(q.title)}</h3></a>`).join('')}</div></main>`}
+  m=`<main class="case"><header class="hero"><a class="crumb" href="index.html#work"><b class="arw">←</b> ${U('work')}</a><div class="eye">${num(i)} · ${L(p.tag)}</div><h1>${L(p.title)}</h1><p>${L(p.summary)}</p><div class="ctas">${proto(p)}</div></header>${p.image?`<img class="cover-img" data-trim src="${esc(p.image)}" alt="">`:''}${body(p)}<div class="pager">${[[a,'prev'],[b,'next']].map(([q,k])=>`<a class="btn ghost" href="${url(q)}" title="${L(q.title)}">${k=='prev'?'<b class="arw">←</b> ':''}${U(k)}${k=='next'?' <b class="arw">→</b>':''}</a>`).join('')}</div></main>`}
  document.title=(p?L(p.title)+' — ':'')+L(S.name);
  document.body.innerHTML=`<nav><a class="logo" href="index.html">${S.logo?`<img src="${esc(S.logo)}" alt="">`:'✦'}</a><div class="acts">${page=='home'?'':`<a class="navl" href="index.html">${U('home')}</a>`}<a href="about.html">${U('about')}</a><button class="lang">${lang=='en'?'العربية':'English'}</button><a class="btn" href="${esc(S.resume)||'#'}" download>${dl}${U('resume')}</a></div></nav>${m}<footer><span class="eye">${U('touch')}</span><h2>${U('cta')}</h2><a class="btn" href="mailto:${esc(S.email)}">${U('hello')} ${arw}</a><div class="bar"><span>${L(S.name)}</span><div><a class="social" href="${esc(S.linkedin)}">LinkedIn</a><a class="social" href="${esc(S.github)}">GitHub</a><a class="social" href="mailto:${esc(S.email)}">${U('email')}</a></div><a href="#" onclick="scrollTo(0,0);return false">${U('top')}</a></div><p>© ${new Date().getFullYear()} ${L(S.name)}</p></footer>`;
+ document.querySelectorAll('img[data-trim]').forEach(trim);
  document.querySelector('.lang').onclick=()=>{lang=lang=='en'?'ar':'en';try{localStorage.lang=lang}catch{}render()};
 }
 render();if(location.hash=='#work')document.getElementById('work')?.scrollIntoView();
