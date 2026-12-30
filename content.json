@@ -537,18 +537,18 @@
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
-      "en": "UX Review & UI Design",
-      "ar": "مراجعة تجربة المستخدم وتصميم الواجهات"
+      "en": "From Standards Review to Interface Redesign",
+      "ar": "من مراجعة المعايير إلى إعادة تصميم الواجهة"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "My role involved reviewing the existing homepage from a user experience perspective, analyzing its components against the Platforms Code requirements, and identifying gaps and improvement opportunities. I then translated these findings into design decisions and redesigned the homepage in Figma, focusing on consistency, clarity, and usability.",
+      "ar": "تضمن دوري مراجعة الصفحة الرئيسية من منظور تجربة المستخدم، وتحليل عناصرها ومقارنتها بمتطلبات كود المنصات، وتحديد الفجوات وفرص التحسين. ثم ترجمة الملاحظات إلى قرارات تصميمية وإعادة بناء الواجهة في Figma بما يحقق الاتساق والوضوح وسهولة الاستخدام."
      },
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Reviewing and analyzing the existing homepage.",
+        "ar": "مراجعة الصفحة الحالية وتحليل مكوناتها"
        },
        "text": {
         "en": "[Add details]",
@@ -557,8 +557,8 @@
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Assessing the design against the Platforms Code requirements.",
+        "ar": "مقارنة التصميم بمتطلبات كود المنصات"
        },
        "text": {
         "en": "[Add details]",
