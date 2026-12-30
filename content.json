@@ -785,18 +785,18 @@
         "ar": "المنصة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Web & Mobile",
+        "ar": "منصة & جوال "
        }
       },
       {
        "title": {
-        "en": "Timeline",
-        "ar": "المدة"
+        "en": "Tool",
+        "ar": "الأداة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Figma",
+        "ar": "Figma"
        }
       }
      ],
