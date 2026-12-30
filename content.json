@@ -519,22 +519,22 @@
       },
       {
        "title": {
-        "en": "Tools",
-        "ar": "الأداة"
-       },
-       "text": {
-        "en": "Figma",
-        "ar": "Figma"
-       }
-      },
-      {
-       "title": {
         "en": "My Role",
         "ar": "دوري "
        },
        "text": {
         "en": "UX Review & UI Design",
         "ar": "مراجعة تجربة المستخدم وتصميم الواجهات"
+       }
+      },
+      {
+       "title": {
+        "en": "Tools",
+        "ar": "الأداة"
+       },
+       "text": {
+        "en": "Figma",
+        "ar": "Figma"
        }
       }
      ],
