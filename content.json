@@ -541,8 +541,8 @@
       "ar": "من مراجعة المعايير إلى إعادة تصميم الواجهة"
      },
      "text": {
-      "en": "My role involved reviewing the existing homepage from a user experience perspective, analyzing its components against the Platforms Code requirements, and identifying gaps and improvement opportunities. I then translated these findings into design decisions and redesigned the homepage in Figma, focusing on consistency, clarity, and usability.",
-      "ar": "تضمن دوري مراجعة الصفحة الرئيسية من منظور تجربة المستخدم، وتحليل عناصرها ومقارنتها بمتطلبات كود المنصات، وتحديد الفجوات وفرص التحسين. ثم ترجمة الملاحظات إلى قرارات تصميمية وإعادة بناء الواجهة في Figma بما يحقق الاتساق والوضوح وسهولة الاستخدام."
+      "en": "",
+      "ar": ""
      },
      "items": [
       {
@@ -551,8 +551,8 @@
         "ar": "مراجعة الصفحة الحالية وتحليل مكوناتها"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       },
       {
@@ -561,8 +561,8 @@
         "ar": "مقارنة التصميم بمتطلبات كود المنصات"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       },
       {
@@ -571,8 +571,8 @@
         "ar": "تحديد الفجوات وعناصر التحسين"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       },
       {
@@ -581,8 +581,8 @@
         "ar": "إعادة تصميم الصفحة الرئيسية وتطوير الواجهة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "",
+        "ar": ""
        }
       }
      ],
