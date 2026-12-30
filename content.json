@@ -547,42 +547,42 @@
      "items": [
       {
        "title": {
-        "en": "Reviewing and analyzing the existing homepage.",
-        "ar": "مراجعة الصفحة الحالية وتحليل مكوناتها"
+        "en": "Existing Interface Review",
+        "ar": "مراجعة الواجهة الحالية"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Reviewed the homepage components, evaluating content presentation, services, and interactive elements from a user experience perspective.",
+        "ar": "تحليل مكونات الصفحة الرئيسية وتقييم طريقة عرض المحتوى والخدمات والعناصر التفاعلية من منظور تجربة المستخدم."
        }
       },
       {
        "title": {
-        "en": "Assessing the design against the Platforms Code requirements.",
-        "ar": "مقارنة التصميم بمتطلبات كود المنصات"
+        "en": "Platforms Code Assessment",
+        "ar": "تقييم التوافق مع معايير كود المنصات"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Evaluated interface components against the Platforms Code requirements to identify alignment with established design standards.",
+        "ar": "مراجعة عناصر الواجهة ومقارنتها بمتطلبات كود المنصات، لتحديد مدى توافق التصميم مع المعايير المعتمدة."
        }
       },
       {
        "title": {
-        "en": "Identifying gaps and opportunities for improvement.",
-        "ar": "تحديد الفجوات وعناصر التحسين"
+        "en": "Gap Analysis & Improvement Opportunities",
+        "ar": " تحليل الفجوات وتحديد فرص التحسين"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Identified design gaps and improvement opportunities in component consistency, content organization, and interactive element usability.",
+        "ar": "رصد جوانب عدم التوافق وتحديد فرص تحسين اتساق المكونات، وتنظيم المحتوى، ووضوح عناصر التفاعل وسهولة استخدامها."
        }
       },
       {
        "title": {
-        "en": "Redesigning and refining the homepage interface.",
-        "ar": "إعادة تصميم الصفحة الرئيسية وتطوير الواجهة"
+        "en": "Homepage Redesign",
+        "ar": " إعادة تصميم الصفحة الرئيسية"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Translated review findings into an improved Figma design, aligning the interface with the Platforms Code while enhancing visual hierarchy, component consistency, and usability.",
+        "ar": "تحويل نتائج المراجعة إلى تصميم محسّن في Figma، مع مراعاة متطلبات كود المنصات وتحسين التسلسل البصري واتساق العناصر وسهولة الاستخدام."
        }
       }
      ],
