@@ -899,54 +899,6 @@
      "images": []
     },
     {
-     "type": "cards",
-     "label": {
-      "en": "Research & analysis",
-      "ar": "البحث والتحليل"
-     },
-     "title": {
-      "en": "[Research & analysis heading]",
-      "ar": "[عنوان: البحث والتحليل]"
-     },
-     "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
-     },
-     "items": [
-      {
-       "title": {
-        "en": "Title",
-        "ar": "العنوان"
-       },
-       "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
-       }
-      },
-      {
-       "title": {
-        "en": "Title",
-        "ar": "العنوان"
-       },
-       "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
-       }
-      },
-      {
-       "title": {
-        "en": "Title",
-        "ar": "العنوان"
-       },
-       "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
-       }
-      }
-     ],
-     "images": []
-    },
-    {
      "type": "steps",
      "label": {
       "en": "Visitor Journey",
@@ -989,44 +941,6 @@
        "text": {
         "en": "Choosing between finding a team to join or registering an existing team for the competition.",
         "ar": "الانتقال إلى أحد الخيارين: البحث عن فريق للانضمام إليه أو تسجيل فريق جاهز للمنافسة."
-       }
-      }
-     ],
-     "images": []
-    },
-    {
-     "type": "cards",
-     "label": {
-      "en": "Design decisions",
-      "ar": "قرارات التصميم"
-     },
-     "title": {
-      "en": "[Design decisions heading]",
-      "ar": "[عنوان: قرارات التصميم]"
-     },
-     "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
-     },
-     "items": [
-      {
-       "title": {
-        "en": "Title",
-        "ar": "العنوان"
-       },
-       "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
-       }
-      },
-      {
-       "title": {
-        "en": "Title",
-        "ar": "العنوان"
-       },
-       "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
        }
       }
      ],
