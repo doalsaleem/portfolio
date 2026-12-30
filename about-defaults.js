@@ -20,9 +20,9 @@ window.ABOUT={
    "en": "Community & involvement",
    "ar": "المجتمع والمشاركات"
   },
-  "say": {
-   "en": "What people say",
-   "ar": "ماذا قالوا عني"
+  "languages": {
+   "en": "Languages",
+   "ar": "اللغات"
   }
  },
  "tags": [
@@ -56,8 +56,8 @@ window.ABOUT={
   },
   {
    "label": {
-    "en": "Degree",
-    "ar": "المؤهل"
+    "en": "Major",
+    "ar": "التخصص"
    },
    "text": {
     "en": "[Add details]",
@@ -356,36 +356,6 @@ window.ABOUT={
    }
   }
  ],
- "stats": [
-  {
-   "value": "—",
-   "label": {
-    "en": "[Stat]",
-    "ar": "[إحصائية]"
-   }
-  },
-  {
-   "value": "—",
-   "label": {
-    "en": "[Stat]",
-    "ar": "[إحصائية]"
-   }
-  },
-  {
-   "value": "—",
-   "label": {
-    "en": "[Stat]",
-    "ar": "[إحصائية]"
-   }
-  },
-  {
-   "value": "—",
-   "label": {
-    "en": "[Stat]",
-    "ar": "[إحصائية]"
-   }
-  }
- ],
  "community": [
   {
    "icon": "✦",
@@ -393,9 +363,26 @@ window.ABOUT={
     "en": "[Community]",
     "ar": "[المجتمع]"
    },
-   "meta": {
-    "en": "[Dates]",
-    "ar": "[الفترة]"
+   "role": {
+    "en": "[Your role]",
+    "ar": "[دورك]"
+   },
+   "text": {
+    "en": "[Add details]",
+    "ar": "[أضف التفاصيل]"
+   },
+   "tags": [
+    {
+     "en": "[Tag]",
+     "ar": "[وسم]"
+    }
+   ]
+  },
+  {
+   "icon": "✦",
+   "title": {
+    "en": "[Community]",
+    "ar": "[المجتمع]"
    },
    "role": {
     "en": "[Your role]",
@@ -418,10 +405,6 @@ window.ABOUT={
     "en": "[Community]",
     "ar": "[المجتمع]"
    },
-   "meta": {
-    "en": "[Dates]",
-    "ar": "[الفترة]"
-   },
    "role": {
     "en": "[Your role]",
     "ar": "[دورك]"
@@ -443,10 +426,6 @@ window.ABOUT={
     "en": "[Community]",
     "ar": "[المجتمع]"
    },
-   "meta": {
-    "en": "[Dates]",
-    "ar": "[الفترة]"
-   },
    "role": {
     "en": "[Your role]",
     "ar": "[دورك]"
@@ -461,48 +440,6 @@ window.ABOUT={
      "ar": "[وسم]"
     }
    ]
-  },
-  {
-   "icon": "✦",
-   "title": {
-    "en": "[Community]",
-    "ar": "[المجتمع]"
-   },
-   "meta": {
-    "en": "[Dates]",
-    "ar": "[الفترة]"
-   },
-   "role": {
-    "en": "[Your role]",
-    "ar": "[دورك]"
-   },
-   "text": {
-    "en": "[Add details]",
-    "ar": "[أضف التفاصيل]"
-   },
-   "tags": [
-    {
-     "en": "[Tag]",
-     "ar": "[وسم]"
-    }
-   ]
-  }
- ],
- "testimonials": [
-  {
-   "source": "LinkedIn",
-   "text": {
-    "en": "[A real recommendation you received]",
-    "ar": "[توصية حقيقية وصلتك]"
-   },
-   "author": {
-    "en": "[Name]",
-    "ar": "[الاسم]"
-   },
-   "role": {
-    "en": "[Job title]",
-    "ar": "[المسمى الوظيفي]"
-   }
   }
  ],
  "languages": [

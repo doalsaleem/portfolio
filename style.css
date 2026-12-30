@@ -62,3 +62,5 @@ small{color:var(--mute);display:block;margin-bottom:.5rem}.say{max-width:760px;m
 @media(max-width:760px){.intro,.story .grid{grid-template-columns:1fr}.story .skills{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}.strip{grid-auto-flow:row}.step:before{display:none}}
 .ico img{width:100%;height:100%;object-fit:contain;padding:5px}.skills .ico{width:64px;height:64px}
 .vis span img{position:static;width:1.5em;height:1.5em;object-fit:contain}
+.skills .ico{width:76px;height:48px;background:none;border-radius:0;grid-template:100%/100%}.skills .ico img{min-width:0;min-height:0;padding:0}
+.btn svg{width:18px;height:18px;vertical-align:-3px;margin-inline-end:.45rem}.langs .pills{align-items:center}
