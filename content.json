@@ -134,8 +134,8 @@
     "ar": "مدراج"
    },
    "summary": {
-    "en": "Midraj is an interactive soft skills development app that transforms traditional learning into a practical experience through real-life scenario simulations, short daily challenges, and personalized learning paths. It helps users understand their abilities, identify areas for improvement, and continuously develop their skills through an engaging learning experience.",
-    "ar": "مدراج هو تطبيق تفاعلي لتطوير المهارات الناعمة، يحوّل التعلم التقليدي إلى تجربة عملية من خلال محاكاة المواقف الواقعية، والتحديات اليومية القصيرة، ومسارات التعلم المخصصة. يهدف التطبيق إلى مساعدة المستخدمين على اكتشاف قدراتهم، وتحديد فرص التحسين، وتطوير مهاراتهم بطريقة مرنة ومحفزة."
+    "en": "Learn, Practice, and Grow Every Day.",
+    "ar": "تعلّم، مارس، وتطوّر كل يوم."
    },
    "tag": {
     "en": "Soft Skills Development App",
@@ -153,8 +153,8 @@
       "ar": "[عنوان: نظرة عامة]"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "Midraj is an interactive soft skills development app that transforms lengthy theoretical learning into short, practical daily experiences. Through personalized learning paths, real-life simulations, and interactive challenges, users can discover their skill levels and continuously improve them.",
+      "ar": "مدراج هو تطبيق تفاعلي لتطوير المهارات الناعمة، يهدف إلى تحويل التعلم من تجربة نظرية طويلة إلى ممارسة يومية قصيرة وواقعية. يعتمد على مسارات تعلم مخصصة، ومحاكاة مواقف عملية، وتحديات تفاعلية تساعد المستخدم على اكتشاف مستوى مهاراته وتطويرها باستمرار."
      },
      "items": [
       {
@@ -163,18 +163,18 @@
         "ar": "المنصة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Mobile Application",
+        "ar": "تطبيق جوال "
        }
       },
       {
        "title": {
-        "en": "Timeline",
-        "ar": "المدة"
+        "en": "Tools",
+        "ar": "الادوات "
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Figma",
+        "ar": "Figma "
        }
       }
      ],
@@ -183,16 +183,16 @@
     {
      "type": "cards",
      "label": {
-      "en": "UX/UI Design",
+      "en": "My role",
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
-      "en": "[My role heading]",
-      "ar": "[عنوان: دوري ومسؤولياتي]"
+      "en": "UX/UI Design",
+      "ar": "تصميم وتحسين تجربة مستخدم "
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "",
+      "ar": ""
      },
      "items": [
       {
