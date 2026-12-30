@@ -207,32 +207,32 @@
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "UX Architecture",
+        "ar": "تخطيط التجربة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Developed user personas and journey maps, structured information, and defined user flows.",
+        "ar": "إنشاء شخصيات المستخدمين ورحلة المستخدم، وتنظيم المعلومات وتحديد تدفقات الاستخدام."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "UI Design",
+        "ar": "تصميم الواجهات"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Created wireframes and user interfaces, and developed a design system to ensure visual consistency.",
+        "ar": "تصميم المخططات الهيكلية والواجهات، وبناء نظام تصميم يضمن الاتساق البصري."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Evaluation & Testing",
+        "ar": "التقييم والاختبار"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Conducted heuristic evaluations and usability testing to identify usability issues and improvement opportunities.",
+        "ar": "إجراء التقييم الاستدلالي واختبارات قابلية الاستخدام لتحديد مشكلات الاستخدام وفرص التحسين."
        }
       }
      ],
