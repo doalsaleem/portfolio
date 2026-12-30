@@ -1757,8 +1757,16 @@
     },
     "tags": [
      {
-      "en": "[Tag]",
-      "ar": "[وسم]"
+      "en": "Volunteering",
+      "ar": "العمل التطوعي"
+     },
+     {
+      "en": "Knowledge Sharing",
+      "ar": "مشاركة المعرفة"
+     },
+     {
+      "en": "Technology",
+      "ar": "التقنية"
      }
     ]
    },
