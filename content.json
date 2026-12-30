@@ -627,10 +627,10 @@
      "images": []
     },
     {
-     "type": "cards",
+     "type": "steps",
      "label": {
-      "en": "Research & analysis",
-      "ar": "البحث والتحليل"
+      "en": "Areas of Focus",
+      "ar": "مجالات التحسين"
      },
      "title": {
       "en": "[Research & analysis heading]",
@@ -643,32 +643,32 @@
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Interface Consistency",
+        "ar": "اتساق الواجهة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Aligning interface components and visual elements with the Platforms Code patterns.",
+        "ar": "توحيد أسلوب المكونات والعناصر البصرية بما يتماشى مع أنماط كود المنصات."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Content Organization",
+        "ar": "تنظيم المحتوى"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Improving visual hierarchy and information structure to make investment opportunities easier to discover.",
+        "ar": "تحسين التسلسل البصري وترتيب المعلومات لتسهيل استكشاف الفرص الاستثمارية."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Usability",
+        "ar": "سهولة الاستخدام"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Improving the clarity of buttons, links, and interactive elements to support easier access to content and services.",
+        "ar": "تعزيز وضوح الأزرار والروابط وعناصر التفاعل، وتسهيل الوصول إلى المحتوى والخدمات."
        }
       }
      ],
@@ -767,15 +767,30 @@
       "ar": "الشاشات"
      },
      "title": {
-      "en": "[Screens heading]",
-      "ar": "[عنوان: الشاشات]"
+      "en": "Homepage",
+      "ar": "الواجهة الرئيسية"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "After",
+      "ar": "التصميم الجديد"
      },
      "items": [],
-     "images": []
+     "images": [
+      {
+       "src": "uploads/1798659795885-shot_1x__7_.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      },
+      {
+       "src": "uploads/1798659810738-shot_1x__8_.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      }
+     ]
     },
     {
      "type": "outcome",
@@ -793,6 +808,38 @@
      },
      "items": [],
      "images": []
+    },
+    {
+     "type": "cards",
+     "label": {
+      "en": "Before ",
+      "ar": "التصميم السابق"
+     },
+     "title": {
+      "en": "",
+      "ar": ""
+     },
+     "text": {
+      "en": "",
+      "ar": ""
+     },
+     "items": [],
+     "images": [
+      {
+       "src": "uploads/1798660573785-shot_1x__9_.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      },
+      {
+       "src": "uploads/1798660589857-shot_1x__10_.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      }
+     ]
     }
    ]
   },
