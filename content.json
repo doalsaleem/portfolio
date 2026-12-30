@@ -293,32 +293,32 @@
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Learning Overload",
+        "ar": "تشتت مصادر التعلم"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Too many platforms and courses make it difficult for learners to choose a suitable resource and know where to start.",
+        "ar": "تعدد المنصات والدورات يجعل اختيار مصدر مناسب ونقطة بداية واضحة أمرًا مربكًا للمتعلم."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Mental Fatigue & Passive Learning",
+        "ar": "الإرهاق والتعلم السلبي"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Lengthy educational content and passive learning methods limit opportunities for practical application.",
+        "ar": "طول المحتوى التعليمي والاعتماد على المشاهدة والاستماع يقللان من فرص الممارسة والتطبيق."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Lack of Skill Awareness",
+        "ar": "غياب وضوح المهارات"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Learners need a clear understanding of their skill levels, strengths, and specific areas requiring improvement.",
+        "ar": "يحتاج المتعلم إلى معرفة دقيقة بمستوى مهاراته، وتحديد نقاط قوته والجوانب التي تتطلب تحسينًا"
        }
       }
      ],
