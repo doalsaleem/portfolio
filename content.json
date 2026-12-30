@@ -1432,9 +1432,9 @@
     "en": "Community & involvement",
     "ar": "المجتمع والمشاركات"
    },
-   "say": {
-    "en": "What people say",
-    "ar": "ماذا قالوا عني"
+   "languages": {
+    "en": "Languages",
+    "ar": "اللغات"
    }
   },
   "tags": [
@@ -1468,8 +1468,8 @@
    },
    {
     "label": {
-     "en": "Degree",
-     "ar": "المؤهل"
+     "en": "Major",
+     "ar": "التخصص"
     },
     "text": {
      "en": "[Add details]",
@@ -1740,46 +1740,33 @@
     }
    }
   ],
-  "stats": [
-   {
-    "value": "—",
-    "label": {
-     "en": "[Stat]",
-     "ar": "[إحصائية]"
-    }
-   },
-   {
-    "value": "—",
-    "label": {
-     "en": "[Stat]",
-     "ar": "[إحصائية]"
-    }
-   },
-   {
-    "value": "—",
-    "label": {
-     "en": "[Stat]",
-     "ar": "[إحصائية]"
-    }
-   },
-   {
-    "value": "—",
-    "label": {
-     "en": "[Stat]",
-     "ar": "[إحصائية]"
-    }
-   }
-  ],
   "community": [
    {
     "icon": "✦",
     "title": {
+     "en": "Google Club",
+     "ar": "نادي قوقل الجامعي"
+    },
+    "role": {
+     "en": "Member",
+     "ar": "عضو"
+    },
+    "text": {
+     "en": "- Participated in university club activities and technology-related events.\n- Explored emerging technologies and developments in the tech field.",
+     "ar": "- المشاركة في أنشطة النادي والفعاليات التقنية داخل الجامعة.\n- الاطلاع على التقنيات والممارسات الحديثة في المجال التقني."
+    },
+    "tags": [
+     {
+      "en": "[Tag]",
+      "ar": "[وسم]"
+     }
+    ]
+   },
+   {
+    "icon": "✦",
+    "title": {
      "en": "[Community]",
      "ar": "[المجتمع]"
-    },
-    "meta": {
-     "en": "[Dates]",
-     "ar": "[الفترة]"
     },
     "role": {
      "en": "[Your role]",
@@ -1802,10 +1789,6 @@
      "en": "[Community]",
      "ar": "[المجتمع]"
     },
-    "meta": {
-     "en": "[Dates]",
-     "ar": "[الفترة]"
-    },
     "role": {
      "en": "[Your role]",
      "ar": "[دورك]"
@@ -1827,10 +1810,6 @@
      "en": "[Community]",
      "ar": "[المجتمع]"
     },
-    "meta": {
-     "en": "[Dates]",
-     "ar": "[الفترة]"
-    },
     "role": {
      "en": "[Your role]",
      "ar": "[دورك]"
@@ -1845,48 +1824,6 @@
       "ar": "[وسم]"
      }
     ]
-   },
-   {
-    "icon": "✦",
-    "title": {
-     "en": "[Community]",
-     "ar": "[المجتمع]"
-    },
-    "meta": {
-     "en": "[Dates]",
-     "ar": "[الفترة]"
-    },
-    "role": {
-     "en": "[Your role]",
-     "ar": "[دورك]"
-    },
-    "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
-    },
-    "tags": [
-     {
-      "en": "[Tag]",
-      "ar": "[وسم]"
-     }
-    ]
-   }
-  ],
-  "testimonials": [
-   {
-    "source": "LinkedIn",
-    "text": {
-     "en": "[A real recommendation you received]",
-     "ar": "[توصية حقيقية وصلتك]"
-    },
-    "author": {
-     "en": "[Name]",
-     "ar": "[الاسم]"
-    },
-    "role": {
-     "en": "[Job title]",
-     "ar": "[المسمى الوظيفي]"
-    }
    }
   ],
   "languages": [
