@@ -499,12 +499,12 @@
       "ar": "نظرة عامة"
      },
      "title": {
-      "en": "[Overview heading]",
-      "ar": "[عنوان: نظرة عامة]"
+      "en": "A More Consistent Digital Experience Through the Platforms Code",
+      "ar": "تجربة رقمية أكثر اتساقًا مع معايير كود المنصات"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "Furas is a unified government portal that enables investors to explore real estate and municipal investment opportunities offered by government entities across Saudi Arabia. This project focused on reviewing and redesigning its homepage to align with the Platforms Code, enhance interface consistency, improve content organization, and clarify interactive elements.",
+      "ar": "بوابة فرص هي منصة حكومية موحدة تتيح للمستثمرين استكشاف الفرص الاستثمارية العقارية والبلدية التي تطرحها الجهات الحكومية في مختلف مناطق المملكة. ركز المشروع على مراجعة وإعادة تصميم الصفحة الرئيسية للبوابة، بما يحقق مواءمتها مع متطلبات كود المنصات، ويرتقي باتساق الواجهة وتنظيم المحتوى ووضوح عناصر التفاعل."
      },
      "items": [
       {
@@ -513,18 +513,18 @@
         "ar": "المنصة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Government Web Portal",
+        "ar": "بوابة لمنصة حكومية"
        }
       },
       {
        "title": {
-        "en": "Timeline",
-        "ar": "المدة"
+        "en": "Tools",
+        "ar": "الأداة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Figma",
+        "ar": "Figma"
        }
       }
      ],
