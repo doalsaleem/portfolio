@@ -591,8 +591,8 @@
     {
      "type": "pair",
      "label": {
-      "en": "Problem & objectives",
-      "ar": "المشكلة والأهداف"
+      "en": "Problem & Areas of Focus",
+      "ar": "المشكلة و مجالات التحسن "
      },
      "title": {
       "en": "How Can We Align with the Platforms Code While Preserving the Portal's Identity?",
@@ -609,18 +609,8 @@
         "ar": "المشكلة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
-       }
-      },
-      {
-       "title": {
-        "en": "Objectives",
-        "ar": "الأهداف"
-       },
-       "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "The challenge was to evaluate the existing homepage against the Platforms Code requirements, identify design gaps, and redesign the interface to improve component consistency, content clarity, and access to investment opportunities and services, while preserving the identity and purpose of the Furas portal.",
+        "ar": "تمثل التحدي في مراجعة الصفحة الرئيسية الحالية وتحديد مدى توافق عناصرها مع متطلبات كود المنصات، ثم إعادة تنظيم وتصميم الواجهة بما يعزز اتساق المكونات، ووضوح المحتوى، وسهولة الوصول إلى الفرص والخدمات، مع الحفاظ على هوية بوابة فرص وطبيعة خدماتها الاستثمارية."
        }
       }
      ],
@@ -633,12 +623,12 @@
       "ar": "مجالات التحسين"
      },
      "title": {
-      "en": "[Research & analysis heading]",
-      "ar": "[عنوان: البحث والتحليل]"
+      "en": "Key Design Improvement Areas",
+      "ar": "محاور التحسين التصميمي"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The redesign focused on three key areas to improve the platform experience, consistency, and usability.",
+      "ar": "تم التركيز على ثلاثة محاور رئيسية تهدف إلى تحسين تجربة المنصة وتعزيز اتساقها وسهولة استخدامها"
      },
      "items": [
       {
