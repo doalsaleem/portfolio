@@ -949,46 +949,46 @@
     {
      "type": "steps",
      "label": {
-      "en": "User journey",
-      "ar": "رحلة المستخدم"
+      "en": "Visitor Journey",
+      "ar": "رحلة زائر الصفحة"
      },
      "title": {
-      "en": "[User journey heading]",
-      "ar": "[عنوان: رحلة المستخدم]"
+      "en": "From Discovering the Tournament to Choosing How to Participate",
+      "ar": "من اكتشاف البطولة إلى اختيار طريقة المشاركة"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The page experience was structured to guide visitors from discovering the tournament and exploring its details to choosing the participation path that best suits them.",
+      "ar": "تم تنظيم تجربة زائر الصفحة لتوجيهه تدريجيًا من التعرف على البطولة ومتابعة تفاصيلها إلى استكشاف خيارات المشاركة واختيار المسار المناسب له."
      },
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Discover the Tournament",
+        "ar": "اكتشاف البطولة "
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Discovering the tournament through the hero section and reviewing registration status and the remaining time.",
+        "ar": "التعرف على البطولة من خلال القسم الرئيسي، والاطلاع على حالة التسجيل والوقت المتبقي."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Explore the Details",
+        "ar": "استكشاف التفاصيل"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Exploring competition stages, prizes, and answers to common participation questions.",
+        "ar": "التعرف على مراحل المنافسة والجوائز والإجابات عن الأسئلة المتعلقة بالمشاركة."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Choose a Participation Path",
+        "ar": "اختيار طريقة المشاركة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Choosing between finding a team to join or registering an existing team for the competition.",
+        "ar": "الانتقال إلى أحد الخيارين: البحث عن فريق للانضمام إليه أو تسجيل فريق جاهز للمنافسة."
        }
       }
      ],
