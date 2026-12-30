@@ -867,32 +867,32 @@
       "ar": "المشكلة والأهداف"
      },
      "title": {
-      "en": "[Problem & objectives heading]",
-      "ar": "[عنوان: المشكلة والأهداف]"
+      "en": "From Tournament Discovery to Easy Participation",
+      "ar": "من اكتشاف البطولة إلى سهولة المشاركة"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "",
+      "ar": ""
      },
      "items": [
       {
        "title": {
-        "en": "Problem",
-        "ar": "المشكلة"
+        "en": "Multiple Tournament Details & Participation Options",
+        "ar": "تعدد تفاصيل البطولة وخيارات المشاركة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Joining the tournament requires accessing multiple details, including competition information, event stages, prizes, and different registration options. The challenge was to organize this information clearly, helping players understand the tournament and choose the participation option that best suits them.",
+        "ar": "تتطلب المشاركة في البطولة الوصول إلى معلومات متعددة، تشمل تفاصيل المنافسة ومراحلها والجوائز، بالإضافة إلى اختلاف خيارات التسجيل بين البحث عن فريق أو تسجيل فريق جاهز. ويكمن التحدي في تنظيم هذه المعلومات وتقديمها بطريقة واضحة تسهّل على اللاعبين فهم البطولة واختيار طريقة المشاركة المناسبة."
        }
       },
       {
        "title": {
-        "en": "Objectives",
-        "ar": "الأهداف"
+        "en": "A Clear & Seamless Tournament Participation Experience",
+        "ar": "تجربة واضحة وسهلة للمشاركة في البطولة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Design a tournament overview page that brings all essential information together, allowing players to explore competition details and prizes, choose between finding a team or registering one, and access registration easily through a consistent web and mobile experience.",
+        "ar": "تصميم صفحة تعريفية تجمع جميع معلومات البطولة في مكان واحد، وتسهّل على اللاعبين استكشاف تفاصيل المنافسة والجوائز، والاختيار بين البحث عن فريق أو تسجيل فريق، والوصول إلى التسجيل بسهولة، من خلال تجربة متناسقة للويب والجوال."
        }
       }
      ],
