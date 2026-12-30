@@ -26,8 +26,8 @@
    "ar": "أعمل في مجال تجربة المستخدم والتجربة الرقمية، مع اهتمام بتحليل المنتجات والمنصات الرقمية وتقييم جودة التجربة التي تقدمها للمستخدمين. تشمل خبرتي مراجعة الواجهات والخدمات الرقمية، وتقييم مدى تطبيق معايير هيئة الحكومة الرقمية، وتحديد فرص التحسين والفجوات التي تؤثر على جودة التجربة. كما أتولى متابعة أعمال التطوير والتحسين، ومراجعة نتائج التقييمات والتوصيات، والتأكد من تقدم المنصات نحو تحقيق المتطلبات ومستويات النضج المستهدفة ."
   },
   "story": {
-   "en": "[Your full story] ل",
-   "ar": "[قصتك الكاملة]"
+   "en": "My journey began with studying Computer Science, where I built a technical foundation in understanding digital systems and products. During my cooperative training in the Customer Experience Department, I was introduced to different aspects of the field, from experience design and improvement to data analysis. This experience sparked my interest in user experience and showed me how technical knowledge and user needs can come together to create better digital products.\n\nAs my experience grew, I developed a deeper interest in UX/UI design and began working on designing and improving interfaces, evaluating digital platforms from usability and accessibility perspectives, identifying gaps, and following up on improvements.",
+   "ar": "بدأت رحلتي بدراسة علوم الحاسب، حيث اكتسبت أساسًا تقنيًا في فهم الأنظمة والمنتجات الرقمية. وخلال تدريبي التعاوني في إدارة تجربة العميل، تعرّفت على جوانب مختلفة من العمل، من تصميم وتحسين التجارب إلى تحليل البيانات. كانت هذه التجربة نقطة البداية لاكتشاف اهتمامي بتجربة المستخدم، وفهم كيف يمكن الجمع بين المعرفة التقنية واحتياجات المستخدم لتطوير منتجات رقمية أفضل.\n\nمع تطور خبرتي، اتجهت إلى التعمق في تصميم تجربة وواجهات المستخدم، وأصبحت أعمل على تصميم الواجهات وتحسينها، وتقييم المنصات الرقمية من منظور سهولة الاستخدام والإتاحة، وتحليل الفجوات ومتابعة التحسينات."
   },
   "badge": {
    "en": "Open to work",
@@ -1459,11 +1459,11 @@
    {
     "label": {
      "en": "Based in",
-     "ar": "المقر"
+     "ar": "مقيمة في "
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "Riyadh, Saudi Arabia",
+     "ar": "الرياض، المملكة العربية السعودية"
     }
    },
    {
@@ -1472,8 +1472,8 @@
      "ar": "التخصص"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "Computer Science",
+     "ar": "علوم الحاسب"
     }
    },
    {
@@ -1482,8 +1482,8 @@
      "ar": "سنة التخرج"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "Graduated 2024",
+     "ar": "دفعه 2024"
     }
    },
    {
@@ -1492,8 +1492,8 @@
      "ar": "متاح لـ"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "UX/UI Design · Digital Experience · Digital Product Design",
+     "ar": "تصميم تجربة المستخدم · التجربة الرقمية · تصميم المنتجات الرقمية"
     }
    }
   ],
