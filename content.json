@@ -424,8 +424,27 @@
       "en": "This collection showcases Midraj's key interfaces, illustrating how the experience structure and user flows were translated into a cohesive visual and interactive design.",
       "ar": "تعرض هذه المجموعة الواجهات الرئيسية لتطبيق مدراج، وتوضح كيفية ترجمة هيكلة التجربة وتدفقات الاستخدام إلى تصميم بصري وتفاعلي متكامل."
      },
-     "items": [],
-     "images": []
+     "items": [
+      {
+       "title": {
+        "en": "",
+        "ar": ""
+       },
+       "text": {
+        "en": "",
+        "ar": ""
+       }
+      }
+     ],
+     "images": [
+      {
+       "src": "uploads/1798654339079-shot_1x.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      }
+     ]
     },
     {
      "type": "outcome",
