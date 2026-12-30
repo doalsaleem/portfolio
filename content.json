@@ -793,23 +793,6 @@
      ]
     },
     {
-     "type": "outcome",
-     "label": {
-      "en": "Outcome",
-      "ar": "النتائج"
-     },
-     "title": {
-      "en": "[Outcome heading]",
-      "ar": "[عنوان: النتائج]"
-     },
-     "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
-     },
-     "items": [],
-     "images": []
-    },
-    {
      "type": "cards",
      "label": {
       "en": "Before ",
@@ -840,6 +823,23 @@
        }
       }
      ]
+    },
+    {
+     "type": "outcome",
+     "label": {
+      "en": "Outcome",
+      "ar": "النتائج"
+     },
+     "title": {
+      "en": "A More Consistent and Intuitive Homepage",
+      "ar": "واجهة رئيسية أكثر اتساقًا ووضوحًا"
+     },
+     "text": {
+      "en": "The project resulted in a redesigned Furas homepage, aligning its components with the Platforms Code requirements while improving content organization, visual consistency, and interaction clarity to support a more intuitive experience for investors.",
+      "ar": "أسفر المشروع عن إعادة تصميم الصفحة الرئيسية لبوابة فرص، من خلال مواءمة مكوناتها مع متطلبات كود المنصات، وتحسين تنظيم المحتوى والاتساق البصري ووضوح عناصر التفاعل، لتقديم تجربة أكثر وضوحًا وسهولة للمستثمرين."
+     },
+     "items": [],
+     "images": []
     }
    ]
   },
