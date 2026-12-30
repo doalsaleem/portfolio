@@ -183,7 +183,7 @@
     {
      "type": "cards",
      "label": {
-      "en": "My role",
+      "en": "UX/UI Design",
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
@@ -246,11 +246,11 @@
      },
      "title": {
       "en": "[Problem & objectives heading]",
-      "ar": "[عنوان: المشكلة والأهداف]"
+      "ar": "لماذا يحتاج تطوير المهارات إلى تجربة مختلفة؟"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "Learners often struggle to maintain consistent skill development due to overwhelming learning resources, lengthy theoretical content, and mental fatigue associated with traditional learning methods. They also lack practical opportunities and clear assessments of their skill levels.",
+      "ar": "يواجه المتعلمون صعوبة في الاستمرار بتطوير مهاراتهم بسبب تعدد مصادر التعلم، وطول المحتوى النظري، والإرهاق الناتج عن أساليب التعلم التقليدية. كما يفتقرون إلى فرص التطبيق العملي والتقييم الواضح لمستوى مهاراتهم."
      },
      "items": [
       {
