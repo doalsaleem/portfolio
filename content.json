@@ -134,12 +134,12 @@
     "ar": "مدراج"
    },
    "summary": {
-    "en": "Learn, Practice, and Grow Every Day.",
-    "ar": "تعلّم، مارس، وتطوّر كل يوم."
+    "en": "An interactive platform for developing soft skills through short daily challenges, realistic scenario simulations, and personalized learning paths.",
+    "ar": "منصة تفاعلية لتطوير المهارات الناعمة من خلال تحديات يومية قصيرة ومحاكاة مواقف واقعية ومسارات تعلم مخصصة."
    },
    "tag": {
     "en": "Soft Skills Development App",
-    "ar": "تطبيق تطوير المهارات الناعمة"
+    "ar": "تطوير المهارات الناعمة"
    },
    "sections": [
     {
@@ -149,12 +149,12 @@
       "ar": "نظرة عامة"
      },
      "title": {
-      "en": "[Overview heading]",
-      "ar": "[عنوان: نظرة عامة]"
+      "en": "An Interactive Approach to Soft Skills Development",
+      "ar": "تجربة تعلم تفاعلية لتطوير المهارات الناعمة"
      },
      "text": {
-      "en": "Midraj is an interactive soft skills development app that transforms lengthy theoretical learning into short, practical daily experiences. Through personalized learning paths, real-life simulations, and interactive challenges, users can discover their skill levels and continuously improve them.",
-      "ar": "مدراج هو تطبيق تفاعلي لتطوير المهارات الناعمة، يهدف إلى تحويل التعلم من تجربة نظرية طويلة إلى ممارسة يومية قصيرة وواقعية. يعتمد على مسارات تعلم مخصصة، ومحاكاة مواقف عملية، وتحديات تفاعلية تساعد المستخدم على اكتشاف مستوى مهاراته وتطويرها باستمرار."
+      "en": "Midraj is an application designed to make soft skills development part of everyday life. It combines practical exercises, short challenges, and realistic simulations to help users understand their skill levels and identify opportunities for improvement through a flexible and engaging learning experience.",
+      "ar": "مدراج تطبيق يهدف إلى جعل تطوير المهارات الناعمة جزءًا من الحياة اليومية، من خلال تجربة تعلم تجمع بين الممارسة العملية والتحديات القصيرة والمحاكاة الواقعية. يساعد التطبيق المستخدمين على اكتشاف مستوياتهم المهارية وتحديد فرص التحسين، ضمن تجربة مرنة ومحفزة تشجع على التعلم المستمر."
      },
      "items": [
       {
@@ -187,22 +187,22 @@
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
-      "en": "UX/UI Design",
-      "ar": "تصميم وتحسين تجربة مستخدم "
+      "en": "From User Research to Experience Design & Evaluation",
+      "ar": "من البحث وفهم المستخدم إلى تصميم التجربة وتقييمها"
      },
      "text": {
-      "en": "",
-      "ar": ""
+      "en": "I contributed to the app's design process, from understanding user needs and analyzing pain points to structuring content, defining user flows, designing interfaces, and evaluating usability.",
+      "ar": "شاركت في مراحل تصميم تجربة التطبيق، بدءًا من فهم احتياجات المستخدمين وتحليل مشكلاتهم، مرورًا بتخطيط هيكلة المحتوى وتدفقات الاستخدام، وصولًا إلى تصميم الواجهات وتقييم قابلية الاستخدام."
      },
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "User Research",
+        "ar": "بحث المستخدم"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Explored target users' needs and behaviors to understand their skill development challenges.",
+        "ar": "تحليل احتياجات وسلوكيات الفئات المستهدفة وفهم التحديات التي تواجهها في تطوير المهارات."
        }
       },
       {
@@ -259,8 +259,8 @@
         "ar": "المشكلة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "People seeking to improve their skills often struggle to maintain consistent learning habits due to overwhelming resources, lengthy educational content, and the mental fatigue associated with traditional learning methods. Many also lack practical opportunities to apply what they learn and clearly identify their skill gaps.",
+        "ar": "يواجه الأشخاص الراغبون في تطوير مهاراتهم صعوبة في الاستمرار بالتعلم؛ نتيجة تعدد المصادر، وطول المحتوى التعليمي، والإرهاق الناتج عن أساليب التعلم التقليدية. كما يفتقر الكثير منهم إلى فرص الممارسة الفعلية ومعرفة مستوى مهاراتهم والجوانب التي تحتاج إلى تطوير."
        }
       },
       {
@@ -269,8 +269,8 @@
         "ar": "الأهداف"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Midraj aims to provide an interactive learning experience that encourages continuous soft skills development through short, engaging daily challenges that fit users' time and needs. It also helps users understand their skill levels, recognize their strengths, and identify areas for improvement, making learning more flexible and connected to everyday practice.",
+        "ar": "يهدف مدراج إلى تقديم تجربة تعلم تفاعلية تساعد المستخدمين على تطوير مهاراتهم الناعمة باستمرار، من خلال تحديات يومية قصيرة ومحفزة تتناسب مع وقتهم واحتياجاتهم. كما يسعى إلى تمكينهم من فهم مستوياتهم المهارية، واكتشاف نقاط قوتهم والجوانب التي تحتاج إلى تحسين، بما يجعل التعلم أكثر مرونة وارتباطًا بالممارسة اليومية."
        }
       }
      ],
