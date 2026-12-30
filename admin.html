@@ -1,23 +1,23 @@
 <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Manage</title>
 <style>body{font:15px system-ui;max-width:820px;margin:auto;padding:1rem}input,textarea,select,button{font:inherit;padding:.4rem;margin:.2rem}textarea,.w{width:96%}details{border:1px solid #8886;border-radius:8px;padding:.5rem;margin:.4rem 0}summary{cursor:pointer;font-weight:600}</style>
 <h1>Manage portfolio</h1><div id="login"><p>GitHub repository (user/repo) and a token with write access to it.</p><input id="repo" class="w" placeholder="username/portfolio"><input id="tok" class="w" type="password" placeholder="Fine-grained token"><button id="in">Sign in</button></div><div id="ed"></div>
-<script src="about-defaults.js?v=5"></script>
+<script src="about-defaults.js"></script>
 <script>
 const $=id=>document.getElementById(id),files={};let C,H,base;
 const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
 const bi=(e='',a='')=>({en:e,ar:a}),item=()=>({title:bi(),text:bi()}),section=()=>({type:'cards',label:bi(),title:bi(),text:bi(),items:[],images:[]});
-const NEW={pills:bi,items:item,images:()=>({src:'',caption:bi()}),sections:()=>({...section(),type:'story',label:bi('New section','قسم جديد')}),projects:()=>({id:'project-'+Date.now(),icon:'✦',image:'',title:bi(),summary:bi(),tag:bi(),prototype:'',sections:newSections()})};
+const NEW={pills:bi,items:item,images:()=>({src:'',caption:bi()}),sections:section,projects:()=>({id:'project-'+Date.now(),icon:'✦',image:'',title:bi(),summary:bi(),tag:bi(),sections:[section()]})};
 for(const [k,v] of Object.entries(ABOUT))if(Array.isArray(v))NEW[k]=()=>structuredClone(v[0]);NEW.tags=()=>bi();
 const b64=b=>new Promise(r=>{const f=new FileReader;f.onload=()=>r(f.result.split(',')[1]);f.readAsDataURL(b)});
 async function api(path,o={}){const r=await fetch(base+path,{...o,headers:H,cache:'no-store'});if(!r.ok)throw Error(r.status+' '+(await r.json()).message);return r.json()}
 async function put(path,content){let sha;try{sha=(await api('/contents/'+path)).sha}catch(e){if(!e.message.startsWith('404'))throw e}await api('/contents/'+path,{method:'PUT',body:JSON.stringify({message:'Update '+path,content,sha})})}
 function field(o,k){const v=o[k];
- if(Array.isArray(v)){const d=el('details',{},el('summary',{textContent:`${k} (${v.length})`}));const draw=()=>{d.replaceChildren(d.firstChild,...v.map((x,i)=>{const move=j=>()=>{if(j<0||j>=v.length)return;[v[i],v[j]]=[v[j],v[i]];draw()};const row=field(v,i);row.prepend(el('button',{textContent:'↑',onclick:move(i-1)}),el('button',{textContent:'↓',onclick:move(i+1)}),el('button',{textContent:k==='sections'?'Delete section / حذف القسم':'Delete',onclick:()=>{if(confirm('Delete this?')){v.splice(i,1);draw()}}}));return row}),el('button',{textContent:'+ Add',onclick:()=>{v.push(NEW[k]());draw()}}))};draw();return d}
- if(v&&typeof v=='object'){const name=isNaN(k)?k:(v.label?.en||v.title?.en||v.en||'#'+(+k+1));
+ if(Array.isArray(v)){const d=el('details',{},el('summary',{textContent:`${k} (${v.length})`}));const draw=()=>{d.replaceChildren(d.firstChild,...v.map((x,i)=>{const move=j=>()=>{if(j<0||j>=v.length)return;[v[i],v[j]]=[v[j],v[i]];draw()};const row=field(v,i);row.prepend(el('button',{textContent:'↑',onclick:move(i-1)}),el('button',{textContent:'↓',onclick:move(i+1)}),el('button',{textContent:'Delete',onclick:()=>{if(confirm('Delete this?')){v.splice(i,1);draw()}}}));return row}),el('button',{textContent:'+ Add',onclick:()=>{v.push(NEW[k]());draw()}}))};draw();return d}
+ if(v&&typeof v=='object'){const name=isNaN(k)?k:(v.title?.en||v.label?.en||v.en||'#'+(+k+1));
   if('en' in v)return el('div',{},el('div',{textContent:name}),...['en','ar'].map(l=>el('textarea',{value:v[l],dir:l=='ar'?'rtl':'ltr',rows:2,oninput:e=>v[l]=e.target.value})));
   return el('details',{},el('summary',{textContent:name}),...Object.keys(v).map(x=>field(v,x)))}
  const set=e=>o[k]=e.target.value,box=el('div',{},el('label',{textContent:k+' '}));
- if(k=='type')box.append(el('select',{onchange:set},...['snapshot','story','gallery','outcome','overview','cards','pair','steps'].map(x=>el('option',{textContent:x,selected:x==v}))));
+ if(k=='type')box.append(el('select',{onchange:set},...['overview','cards','pair','steps','gallery','outcome'].map(x=>el('option',{textContent:x,selected:x==v}))));
  else{const inp=el('input',{value:v,oninput:set,type:/^#/.test(v)?'color':'text'});box.append(inp);
   if(['image','photo','logo','resume','src','icon'].includes(k))box.append(el('input',{type:'file',accept:k=='resume'?'.pdf':'image/*',onchange:async e=>{const f=e.target.files[0];if(!f)return;const p='uploads/'+Date.now()+'-'+f.name.replace(/[^\w.]/g,'_');files[p]=await b64(f);o[k]=inp.value=p}}))}
  return box}
@@ -27,5 +27,5 @@ function edit(){$('login').hidden=true;const msg=el('p',{role:'status'});
   for(const p in files){await put(p,files[p]);delete files[p]}await put('content.js',await b64(new Blob(['window.CONTENT='+JSON.stringify(C)])));await put('content.json',await b64(new Blob([JSON.stringify(C,null,1)])));msg.textContent='Published. The site updates in a minute or two.'}catch(e){msg.textContent='Not published: '+e.message}}}),msg)}
 $('in').onclick=async()=>{try{base='https://api.github.com/repos/'+$('repo').value.trim();H={Authorization:'Bearer '+$('tok').value.trim()};
  if(!(await api('')).permissions?.push)throw Error('No write access.');
- const f=await api('/contents/content.json');C=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));C.aboutPage??=structuredClone(ABOUT);C.aboutPage.skills.forEach(s=>delete s.level);const a=C.aboutPage;C.aboutPage.facts.forEach(f=>{if(['Degree','GPA'].includes(f.label.en))f.label={en:'Major',ar:'التخصص'}});delete a.testimonials;delete a.stats;delete a.headings.say;a.community.forEach(x=>delete x.meta);a.headings.languages??=structuredClone(ABOUT.headings.languages);upgrade(C);edit()}catch(e){alert('Sign in failed: '+e.message)}};
+ const f=await api('/contents/content.json');C=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));C.aboutPage??=structuredClone(ABOUT);C.aboutPage.skills.forEach(s=>delete s.level);const a=C.aboutPage;C.aboutPage.facts.forEach(f=>{if(['Degree','GPA'].includes(f.label.en))f.label={en:'Major',ar:'التخصص'}});delete a.testimonials;delete a.stats;delete a.headings.say;a.community.forEach(x=>delete x.meta);a.headings.languages??=structuredClone(ABOUT.headings.languages);edit()}catch(e){alert('Sign in failed: '+e.message)}};
 </script>
