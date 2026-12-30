@@ -465,3 +465,9 @@ window.ABOUT={
   }
  ]
 }
+;(()=>{const t=(en='',ar='')=>({en,ar}),sec=(type,label,items=[])=>({type,label,title:t(),text:t(),items,images:[]});
+window.filled=v=>{const s=String((v&&typeof v=='object'?v.en||v.ar:v)||'').trim();return !!s&&!s.startsWith('[')};
+window.newSections=()=>[sec('snapshot',t('Project snapshot','لمحة عن المشروع'),[['Category','التصنيف'],['My role','دوري'],['Tools','الأدوات']].map(n=>({title:t(...n),text:t()}))),sec('story',t('The story','القصة')),sec('gallery',t('Visual showcase','العرض المرئي')),sec('outcome',t('Outcome','النتيجة'))];
+window.upgrade=C=>C.projects.forEach((p,i)=>{if(p.prototype!==undefined)return;C.projects[i]=p=Object.assign({id:p.id,icon:p.icon,image:p.image,prototype:''},p);
+ const keep=p.sections.filter(s=>filled(s.title)||filled(s.text)||s.images.length||s.items.some(x=>filled(x.text))),base=newSections();
+ p.sections=base.flatMap(n=>{const k=keep.filter(s=>s.type==n.type);return k.length?k:[n]}).concat(keep.filter(s=>!base.some(n=>n.type==s.type)))})})();
