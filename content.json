@@ -389,22 +389,22 @@
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Microlearning & Simulation",
+        "ar": "التعلم المصغر والمحاكاة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Breaking complex skills into short 3–5-minute challenges and connecting them to realistic scenarios that allow users to apply what they learn.",
+        "ar": "تقسيم المهارات المعقدة إلى تحديات قصيرة تتراوح بين 3 و5 دقائق، وربطها بمواقف واقعية تتيح للمستخدم ممارسة ما يتعلمه."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Visual Feedback & Motivation",
+        "ar": "التقييم والتحفيز البصري"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Using radar charts and progress indicators to communicate skill levels, alongside instant rewards, experience points, and reminders to encourage consistency.",
+        "ar": "استخدام المخطط الراداري ومؤشرات التقدم لتوضيح مستوى المهارات، إلى جانب المكافآت الفورية ونقاط الخبرة والتنبيهات لدعم الاستمرارية."
        }
       }
      ],
