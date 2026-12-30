@@ -1765,16 +1765,16 @@
    {
     "icon": "✦",
     "title": {
-     "en": "[Community]",
-     "ar": "[المجتمع]"
+     "en": "Developmental Datathon",
+     "ar": "الداتاثون التنموي"
     },
     "role": {
-     "en": "[Your role]",
-     "ar": "[دورك]"
+     "en": "Participant",
+     "ar": "مشاركة"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "Participated in an innovation challenge aimed at advancing the developmental housing sector by exploring challenges and proposing innovative ideas and solutions.",
+     "ar": "المشاركة في تجربة ابتكارية تهدف إلى تطوير قطاع الإسكان التنموي، من خلال استكشاف التحديات وتقديم أفكار وحلول مبتكرة تسهم في تطوير القطاع."
     },
     "tags": [
      {
