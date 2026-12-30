@@ -379,12 +379,12 @@
       "ar": "قرارات التصميم"
      },
      "title": {
-      "en": "[Design decisions heading]",
-      "ar": "[عنوان: قرارات التصميم]"
+      "en": "Design Decisions That Make Learning Practical & Engaging",
+      "ar": "قرارات تصميمية تجعل التعلم أكثر عملية وتحفيزًا"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The design decisions focused on reducing learning effort, increasing opportunities for practical application, and making user progress clear and motivating in ways that address the needs of the target audience.",
+      "ar": "ركزت القرارات التصميمية على تقليل عبء التعلم، وزيادة فرص الممارسة، وإظهار تقدم المستخدم بطريقة واضحة ومحفزة، بما يتناسب مع احتياجات الفئات المستهدفة."
      },
      "items": [
       {
