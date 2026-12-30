@@ -519,16 +519,6 @@
       },
       {
        "title": {
-        "en": "My Role",
-        "ar": "دوري "
-       },
-       "text": {
-        "en": "UX Review & UI Design",
-        "ar": "مراجعة تجربة المستخدم وتصميم الواجهات"
-       }
-      },
-      {
-       "title": {
         "en": "Tools",
         "ar": "الأداة"
        },
@@ -547,8 +537,8 @@
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
-      "en": "[My role heading]",
-      "ar": "[عنوان: دوري ومسؤولياتي]"
+      "en": "UX Review & UI Design",
+      "ar": "مراجعة تجربة المستخدم وتصميم الواجهات"
      },
      "text": {
       "en": "[Add text]",
@@ -605,12 +595,12 @@
       "ar": "المشكلة والأهداف"
      },
      "title": {
-      "en": "[Problem & objectives heading]",
-      "ar": "[عنوان: المشكلة والأهداف]"
+      "en": "How Can We Align with the Platforms Code While Preserving the Portal's Identity?",
+      "ar": "كيف نحقق التوافق مع كود المنصات دون التأثير على هوية البوابة؟"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The challenge was to evaluate the existing homepage against the Platforms Code requirements, identify design gaps, and redesign the interface to improve component consistency, content clarity, and access to investment opportunities and services, while preserving the identity and purpose of the Furas portal.",
+      "ar": "تمثل التحدي في مراجعة الصفحة الرئيسية الحالية وتحديد مدى توافق عناصرها مع متطلبات كود المنصات، ثم إعادة تنظيم وتصميم الواجهة بما يعزز اتساق المكونات، ووضوح المحتوى، وسهولة الوصول إلى الفرص والخدمات، مع الحفاظ على هوية بوابة فرص وطبيعة خدماتها الاستثمارية."
      },
      "items": [
       {
