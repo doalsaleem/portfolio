@@ -1597,34 +1597,34 @@
    {
     "value": "01",
     "title": {
-     "en": "[Principle]",
-     "ar": "[مبدأ]"
+     "en": "User-Centered",
+     "ar": "التركيز على المستخدم"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I put user needs at the center of every design and improvement decision",
+     "ar": "أضع احتياجات المستخدم في مقدمة قرارات التصميم والتحسين"
     }
    },
    {
     "value": "02",
     "title": {
-     "en": "[Principle]",
-     "ar": "[مبدأ]"
+     "en": "Evidence-Based Thinking",
+     "ar": "التفكير المبني على الأدلة"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I use research and insights to make informed decisions",
+     "ar": "أعتمد على التحليل والبيانات لاتخاذ قرارات مدروسة"
     }
    },
    {
     "value": "03",
     "title": {
-     "en": "[Principle]",
-     "ar": "[مبدأ]"
+     "en": "Continuous Improvement",
+     "ar": "التطوير المستمر"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I believe every experience is an opportunity to improve",
+     "ar": "أؤمن أن كل تجربة تحمل فرصة للتطوير والتحسين"
     }
    }
   ],
