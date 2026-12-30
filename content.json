@@ -130,16 +130,16 @@
    "icon": "✦",
    "image": "uploads/1798640893518-__________.png",
    "title": {
-    "en": "[Project 1]",
+    "en": "",
     "ar": "[المشروع 1]"
    },
    "summary": {
-    "en": "[One-line summary]",
-    "ar": "[وصف مختصر]"
+    "en": "An interactive learning platform designed to help users develop their personal and professional skills through short daily challenges, realistic scenario simulations, and personalized learning paths that make continuous learning easier and more engaging.",
+    "ar": "منصة تعلم تفاعلية تهدف إلى مساعدة المستخدمين على تطوير مهاراتهم الشخصية والمهنية من خلال تحديات يومية قصيرة، ومحاكاة مواقف واقعية، ومسارات تعلم مخصصة تجعل التطوير المستمر أكثر سهولة وتفاعلية."
    },
    "tag": {
-    "en": "[Category]",
-    "ar": "[التصنيف]"
+    "en": "Interactive Mobile Experience",
+    "ar": "تجربة تطبيق تفاعلية"
    },
    "sections": [
     {
