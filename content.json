@@ -331,42 +331,42 @@
       "ar": "رحلة المستخدم"
      },
      "title": {
-      "en": "[User journey heading]",
-      "ar": "[عنوان: رحلة المستخدم]"
+      "en": "From Scattered Learning to Continuous Development",
+      "ar": "من التشتت في التعلم إلى التطوير المستمر"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The user journey spans ten key stages, taking learners from recognizing their development needs to discovering Midraj, personalizing their experience, practicing challenges, and tracking progress. It transforms key pain points into design opportunities centered around personalization, daily achievements, and consistency.",
+      "ar": "تمتد رحلة المستخدم عبر عشر مراحل رئيسية، تنتقل به من إدراك حاجته إلى تطوير مهاراته إلى اكتشاف مدراج وتخصيص تجربته، ثم ممارسة التحديات ومتابعة تقدمه. تركز الرحلة على تحويل نقاط الألم إلى فرص تصميمية تدعم التخصيص والإنجاز اليومي والاستمرارية."
      },
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Onboarding & Personalization",
+        "ar": "التهيئة والتخصيص"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Users complete a four-step onboarding process to identify their profile and needs and establish a suitable learning path.",
+        "ar": "يمر المستخدم بأربع خطوات للتعرف على شخصيته واحتياجاته، والمساعدة في تحديد مسار تعلم يناسبه."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Practice & Engagement",
+        "ar": "الممارسة والتفاعل"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Users explore their learning paths and practice skills through short challenges and realistic scenario simulations.",
+        "ar": "يستكشف المستخدم مسار التعلم ويبدأ بممارسة المهارات عبر تحديات قصيرة ومحاكاة مواقف واقعية."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Assessment & Continuity",
+        "ar": "التقييم والاستمرارية"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Users receive feedback and rewards, track their development through progress indicators, and receive reminders to maintain consistency.",
+        "ar": "يحصل المستخدم على تغذية راجعة ومكافآت، ويتابع تطوره من خلال مؤشرات التقدم والتنبيهات التذكيرية."
        }
       }
      ],
