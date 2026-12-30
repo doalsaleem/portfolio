@@ -1630,68 +1630,60 @@
   ],
   "skills": [
    {
-    "icon": "",
+    "icon": "uploads/1798591120822-File_Figma_logo.svg",
     "name": {
-     "en": "[Skill 1]",
-     "ar": "[مهارة 1]"
-    },
-    "level": ""
+     "en": "Figma",
+     "ar": "Figma"
+    }
    },
    {
     "icon": "✦",
     "name": {
      "en": "[Skill 2]",
      "ar": "[مهارة 2]"
-    },
-    "level": ""
+    }
    },
    {
     "icon": "✦",
     "name": {
      "en": "[Skill 3]",
      "ar": "[مهارة 3]"
-    },
-    "level": ""
+    }
    },
    {
     "icon": "✦",
     "name": {
      "en": "[Skill 4]",
      "ar": "[مهارة 4]"
-    },
-    "level": ""
+    }
    },
    {
     "icon": "✦",
     "name": {
      "en": "[Skill 5]",
      "ar": "[مهارة 5]"
-    },
-    "level": ""
+    }
    },
    {
     "icon": "✦",
     "name": {
      "en": "[Skill 6]",
      "ar": "[مهارة 6]"
-    },
-    "level": ""
+    }
    },
    {
     "icon": "✦",
     "name": {
      "en": "[Skill 7]",
      "ar": "[مهارة 7]"
-    },
-    "level": ""
+    }
    },
    {
     "icon": "✦",
     "name": {
      "en": "[Skill 8]",
      "ar": "[مهارة 8]"
-    },
-    "level": ""
+    }
    }
   ],
   "experience": [
