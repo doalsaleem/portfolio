@@ -1505,91 +1505,91 @@
    {
     "icon": "♡",
     "title": {
-     "en": "Empathize",
-     "ar": "التعاطف"
+     "en": "Understand",
+     "ar": "الفهم"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I begin by understanding the product, its context, and its objectives. I explore its services, target users, and project requirements to establish a clear foundation before moving into analysis or design.",
+     "ar": "أبدأ بفهم المنتج وسياقه وأهدافه، والتعرّف على الخدمات التي يقدمها والفئات المستفيدة منه. أحرص على فهم متطلبات المشروع وتحديد التحديات قبل البدء في أي تحليل أو تصميم."
     },
     "quote": {
-     "en": "[Your question in this step]",
-     "ar": "[سؤالك في هذه المرحلة]"
+     "en": "What does the product need to achieve?",
+     "ar": "ما الذي يحتاج المنتج إلى تحقيقه؟"
     }
    },
    {
     "icon": "◎",
     "title": {
-     "en": "Define",
-     "ar": "التعريف"
+     "en": "Explore",
+     "ar": "الاستكشاف"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I explore the user experience by navigating through the platform and reviewing its services, interfaces, and user journeys. I focus on understanding how people interact with the product and identifying friction points that may affect their experience.",
+     "ar": "أستكشف تجربة المستخدم من خلال التنقل بين المنصة ومراجعة الخدمات والواجهات والرحلات المختلفة. أركز على فهم طريقة تفاعل المستخدم مع المنتج، وملاحظة نقاط التعقيد أو عدم الوضوح التي قد تؤثر على تجربته."
     },
     "quote": {
-     "en": "[Your question in this step]",
-     "ar": "[سؤالك في هذه المرحلة]"
+     "en": "How does the experience feel from the user's perspective?",
+     "ar": "كيف تبدو التجربة من منظور المستخدم؟"
     }
    },
    {
     "icon": "✦",
     "title": {
-     "en": "Ideate",
-     "ar": "توليد الأفكار"
+     "en": "Evaluate",
+     "ar": "التقييم"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I evaluate the overall experience by reviewing usability, interface consistency, interaction clarity, and service quality. I also assess how well digital platforms align with relevant standards and requirements, including Digital Government Authority guidelines and the Platforms Code.",
+     "ar": "أقيّم جودة التجربة من خلال مراجعة سهولة الاستخدام، واتساق الواجهات، ووضوح التفاعلات والخدمات، ومدى توافق المنصات مع المعايير والمتطلبات ذات العلاقة، بما في ذلك معايير هيئة الحكومة الرقمية وكود المنصات."
     },
     "quote": {
-     "en": "[Your question in this step]",
-     "ar": "[سؤالك في هذه المرحلة]"
+     "en": "How well does the experience meet user needs and quality standards?",
+     "ar": "إلى أي مدى تحقق التجربة متطلبات المستخدم ومعايير الجودة؟"
     }
    },
    {
     "icon": "✎",
     "title": {
-     "en": "Prototype",
-     "ar": "النموذج الأولي"
+     "en": "Analyze",
+     "ar": "التحليل"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I turn evaluation findings into clear, evidence-based insights. I identify experience gaps, assess their impact, and organize findings by priority to support informed decisions and effective improvement planning.",
+     "ar": "أحوّل نتائج التقييم إلى ملاحظات واضحة ومدعومة بالأدلة، وأحدد الفجوات ونقاط التحسين وأثرها على تجربة المستخدم. أعمل على تصنيف الملاحظات وتحديد أولوياتها لتسهيل معالجتها واتخاذ القرارات المناسبة بشأنها."
     },
     "quote": {
-     "en": "[Your question in this step]",
-     "ar": "[سؤالك في هذه المرحلة]"
+     "en": "Which gaps should be addressed first, and why?",
+     "ar": "ما الفجوات التي تستحق المعالجة أولًا؟"
     }
    },
    {
     "icon": "⌕",
     "title": {
-     "en": "Test",
-     "ar": "الاختبار"
+     "en": "Design & Improve",
+     "ar": "التطوير والتحسين"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "I translate insights into practical design solutions and improvement opportunities. This may involve refining user flows, restructuring content, improving interfaces and interactions, or developing prototypes that better serve user needs and product goals.",
+     "ar": "أحوّل نتائج التحليل إلى فرص تطوير وحلول عملية، سواء من خلال تحسين مسارات المستخدم، أو إعادة تنظيم المحتوى، أو تطوير الواجهات والتفاعلات والنماذج الأولية. أحرص على أن تكون الحلول متوافقة مع احتياجات المستخدم وأهداف المنتج."
     },
     "quote": {
-     "en": "[Your question in this step]",
-     "ar": "[سؤالك في هذه المرحلة]"
+     "en": "How can insights become meaningful improvements?",
+     "ar": "كيف يمكن تحويل الملاحظات إلى تجربة أفضل؟"
     }
    },
    {
     "icon": "➤",
     "title": {
-     "en": "Ship",
-     "ar": "الإطلاق"
+     "en": "Follow Through",
+     "ar": "المتابعة والتحقق"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "My work does not end with recommendations. I follow up with relevant teams throughout implementation, review completed changes, and verify that identified gaps have been addressed. I also monitor platform progress toward better digital experiences and higher maturity levels.",
+     "ar": "لا تنتهي العملية عند تقديم التوصيات؛ بل أتابع تنفيذ التحسينات مع الفرق المعنية، وأراجع ما تم تطبيقه للتحقق من معالجة الفجوات وتحقيق المتطلبات. كما أتابع تقدم المنصات نحو تحسين جودة التجربة ورفع مستوى نضجها الرقمي."
     },
     "quote": {
-     "en": "[Your question in this step]",
-     "ar": "[سؤالك في هذه المرحلة]"
+     "en": "Did the improvements solve the problem and achieve the intended outcome?",
+     "ar": "هل عالجت التحسينات المشكلة وحققت النتيجة المطلوبة؟"
     }
    }
   ],
