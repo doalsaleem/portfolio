@@ -476,20 +476,20 @@
    ]
   },
   {
-   "id": "فرص",
+   "id": "Furas",
    "icon": "◆",
-   "image": "uploads/1798657485451-shot_1x__5_.png",
+   "image": "uploads/1798657883697-shot_1x__6_.png",
    "title": {
-    "en": "[Project 2]",
-    "ar": "[المشروع 2]"
+    "en": "Furas Portal – Homepage Redesign",
+    "ar": "إعادة تصميم الصفحة الرئيسية لبوابة فرص"
    },
    "summary": {
-    "en": "[One-line summary]",
-    "ar": "[وصف مختصر]"
+    "en": "Reviewing and redesigning the Furas portal homepage to align with the Platforms Code requirements, improve content organization, interface consistency, and usability.",
+    "ar": "مراجعة وإعادة تصميم الصفحة الرئيسية لبوابة فرص، بهدف مواءمة الواجهة مع متطلبات كود المنصات، وتحسين تنظيم المحتوى واتساق العناصر وسهولة الاستخدام."
    },
    "tag": {
-    "en": "[Category]",
-    "ar": "[التصنيف]"
+    "en": "UI/UX Redesign",
+    "ar": "إعادة تصميم واجهة"
    },
    "sections": [
     {
