@@ -592,7 +592,7 @@
      "type": "pair",
      "label": {
       "en": "Problem & Areas of Focus",
-      "ar": "المشكلة و مجالات التحسن "
+      "ar": "التحدي و مجالات التحسن "
      },
      "title": {
       "en": "How Can We Align with the Platforms Code While Preserving the Portal's Identity?",
@@ -605,8 +605,8 @@
      "items": [
       {
        "title": {
-        "en": "Problem",
-        "ar": "المشكلة"
+        "en": "The Challenge",
+        "ar": "التحدي "
        },
        "text": {
         "en": "The challenge was to evaluate the existing homepage against the Platforms Code requirements, identify design gaps, and redesign the interface to improve component consistency, content clarity, and access to investment opportunities and services, while preserving the identity and purpose of the Furas portal.",
