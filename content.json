@@ -809,8 +809,8 @@
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
-      "en": "UX/UI Designer",
-      "ar": "مصممة تجربة وواجهات المستخدم"
+      "en": "From Structuring the Participation Experience to Responsive Interface Design",
+      "ar": "من تنظيم تجربة المشاركة إلى تصميم واجهات متجاوبة"
      },
      "text": {
       "en": "",
@@ -819,42 +819,42 @@
      "items": [
       {
        "title": {
-        "en": "Structured page content and organized the information hierarchy.",
-        "ar": "تنظيم محتوى الصفحة وتخطيط أقسامها وتسلسل عرض المعلومات."
+        "en": "Content Structure & Information Architecture",
+        "ar": "هيكلة المحتوى وتنظيم المعلومات"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Organized the page sections and tournament information, including competition details, stages, and prizes, to create a clear and structured experience.",
+        "ar": "تنظيم أقسام الصفحة وترتيب معلومات البطولة، بما يشمل تفاصيل المنافسة والمراحل والجوائز، لتقديم المعلومات بشكل واضح ومتسلسل."
        }
       },
       {
        "title": {
-        "en": "Designed responsive interfaces for web and mobile.",
-        "ar": "تصميم واجهات متجاوبة لنسختي الويب والجوال."
+        "en": "Participation & Registration Flows",
+        "ar": " تصميم مسارات المشاركة والتسجيل"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Designed clear participation options that allow players to find a team or register an existing one, making the registration process easier to navigate.",
+        "ar": "تصميم خيارات واضحة تتيح للاعبين البحث عن فريق للانضمام إليه أو تسجيل فريق جاهز للمشاركة، مع تسهيل الوصول إلى إجراءات التسجيل."
        }
       },
       {
        "title": {
-        "en": "Designed participation, registration, and team-finding pathways.",
-        "ar": "تصميم مسارات المشاركة والتسجيل والبحث عن فريق"
+        "en": "UI Design & Visual Direction",
+        "ar": "تصميم الواجهات والتوجه البصري"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Developed interfaces inspired by the competitive gaming atmosphere, using visual hierarchy to highlight key information, prizes, and calls to action.",
+        "ar": "تطوير واجهات تعكس أجواء المنافسة والألعاب الإلكترونية، مع توظيف التسلسل البصري لإبراز المعلومات المهمة والجوائز وأزرار اتخاذ الإجراء."
        }
       },
       {
        "title": {
-        "en": "Developed the visual direction and hierarchy to highlight key information, prizes, and calls to action.",
-        "ar": "تطوير التوجه البصري والتسلسل الهرمي لإبراز المعلومات والجوائز ودعوات التسجيل."
+        "en": "Responsive Design",
+        "ar": " التصميم المتجاوب"
        },
        "text": {
-        "en": "",
-        "ar": ""
+        "en": "Adapted the landing page for web and mobile, considering different screen sizes and organizing content to maintain clarity and usability across devices.",
+        "ar": "تكييف تصميم الصفحة لنسختي الويب والجوال، مع مراعاة اختلاف أحجام الشاشات وتنظيم المحتوى بما يحافظ على وضوح التجربة وسهولة استخدامها."
        }
       }
      ],
