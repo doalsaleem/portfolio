@@ -4,8 +4,9 @@ let lang='en';try{lang=localStorage.lang||'en'}catch{}
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 const L=v=>esc(v&&typeof v=='object'?v[lang]||v.en:v),U=k=>L(C.ui[k]),arw='<b class="arw">→</b>';
 for(const k in C.theme)document.documentElement.style.setProperty('--'+k,C.theme[k]);
+const ic=v=>/\.(png|jpe?g|gif|webp|svg)$/i.test(v)?`<img src="${esc(v)}" alt="">`:esc(v);
 const url=p=>'project.html?id='+encodeURIComponent(p.id);
-const vis=(p,i)=>`<div class="vis" style="--h:${i*47%160-60}deg">${p.image?`<img src="${esc(p.image)}" alt="">`:`<span>${esc(p.icon)}</span>`}</div>`;
+const vis=(p,i)=>`<div class="vis" style="--h:${i*47%160-60}deg">${p.image?`<img src="${esc(p.image)}" alt="">`:`<span>${ic(p.icon)}</span>`}</div>`;
 const face=`<div class="disc">${S.photo?`<img src="${esc(S.photo)}" alt="">`:'✦'}</div>`;
 const pills=`<div class="pills">${S.pills.map(x=>`<span class="pill">${L(x)}</span>`).join('')}</div>`;
 const about=(body,btn)=>`<section class="glass lift about">${face}<div><span class="eye">● ${L(S.badge)}</span><h2>${U('aboutMe')}</h2><p>${L(body)}</p>${pills}${btn?`<a class="btn" href="about.html">${U('story')} ${arw}</a>`:''}</div></section>`;
@@ -22,11 +23,11 @@ function story(){const A=C.aboutPage||window.ABOUT,H=A.headings,pill=x=>`<span c
  const cv=`<a class="btn" href="${esc(S.resume)||'#'}" download>↓ ${U('resume')}</a>`;
  return `<main class="case story"><header class="hero"><h1>${L(S.name)}</h1><div class="pills">${A.tags.map(pill).join('')}</div><p>${L(S.role)}</p><div class="ctas">${cv}<a class="social" href="mailto:${esc(S.email)}">${U('touch')}</a></div></header>
  <section class="intro">${box('who',face+`<span class="pill">● ${L(S.badge)}</span>`)}${box('',`<h2>${L(A.lead)}</h2><p>${L(S.story)}</p><div class="facts">${A.facts.map(x=>`<div><span class="eye">${L(x.label)}</span><p>${L(x.text)}</p></div>`).join('')}</div>`)}</section>`
- +sec('how',A.steps,'grid flow',(x,i)=>box('step',`<b class="node">${i+1}</b><span class="ico">${esc(x.icon)}</span><h3>${L(x.title)}</h3><p>${L(x.text)}</p><p class="q">${L(x.quote)}</p>`),`<p>${L(A.process)}</p>`,strip(A.principles,x=>`<div><h2>${L(x.value)}</h2><h3>${L(x.title)}</h3><p>${L(x.text)}</p></div>`))
- +sec('skills',A.skills,'grid skills',x=>box('',`<span class="ico">${esc(x.icon)}</span><h3>${L(x.name)}</h3><div class="ring" style="--v:${parseInt(x.level)||0}"><b>${x.level?esc(x.level)+'%':'—'}</b></div>`))
+ +sec('how',A.steps,'grid flow',(x,i)=>box('step',`<b class="node">${i+1}</b><span class="ico">${ic(x.icon)}</span><h3>${L(x.title)}</h3><p>${L(x.text)}</p><p class="q">${L(x.quote)}</p>`),`<p>${L(A.process)}</p>`,strip(A.principles,x=>`<div><h2>${L(x.value)}</h2><h3>${L(x.title)}</h3><p>${L(x.text)}</p></div>`))
+ +sec('skills',A.skills,'grid skills',x=>box('',`<span class="ico">${ic(x.icon)}</span><h3>${L(x.name)}</h3>`))
  +sec('exp',A.experience,'spine',x=>box('',`<span class="eye">${L(x.label)}</span><h3>${L(x.title)}</h3><small>${L(x.meta)}</small><p>${L(x.text)}</p>`))
  +sec('edu',A.education,'spine',x=>`<div><h3>${L(x.title)}</h3><small>${L(x.meta)}</small><p>${L(x.text)}</p></div>`)
- +sec('community',A.community,'grid two',x=>box('',`<span class="ico">${esc(x.icon)}</span><h3>${L(x.title)}</h3><small>${L(x.meta)}</small><p class="eye">${L(x.role)}</p><p>${L(x.text)}</p><div class="pills">${x.tags.map(pill).join('')}</div>`),strip(A.stats,x=>`<div><h2>${L(x.value)}</h2><p>${L(x.label)}</p></div>`))
+ +sec('community',A.community,'grid two',x=>box('',`<span class="ico">${ic(x.icon)}</span><h3>${L(x.title)}</h3><small>${L(x.meta)}</small><p class="eye">${L(x.role)}</p><p>${L(x.text)}</p><div class="pills">${x.tags.map(pill).join('')}</div>`),strip(A.stats,x=>`<div><h2>${L(x.value)}</h2><p>${L(x.label)}</p></div>`))
  +sec('say',A.testimonials,'say',x=>box('',`<span class="eye">${L(x.source)}</span><p>“${L(x.text)}”</p><h3>${L(x.author)}</h3><small>${L(x.role)}</small>`))
  +`<div class="glass langs"><div class="pills">${A.languages.map(x=>`<span class="pill">${L(x.title)} · ${L(x.text)}</span>`).join('')}</div>${cv}</div></main>`}
 function render(){

@@ -60,3 +60,5 @@ body:after{background-image:radial-gradient(var(--accent) 1.8px,transparent 2.3p
 small{color:var(--mute);display:block;margin-bottom:.5rem}.say{max-width:760px;margin:auto;text-align:center}.say>*{margin-bottom:1.4rem}
 .langs{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
 @media(max-width:760px){.intro,.story .grid{grid-template-columns:1fr}.story .skills{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}.strip{grid-auto-flow:row}.step:before{display:none}}
+.ico img{width:100%;height:100%;object-fit:contain;padding:5px}.skills .ico{width:64px;height:64px}
+.vis span img{position:static;width:1.5em;height:1.5em;object-fit:contain}

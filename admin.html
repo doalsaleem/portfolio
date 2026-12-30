@@ -19,7 +19,7 @@ function field(o,k){const v=o[k];
  const set=e=>o[k]=e.target.value,box=el('div',{},el('label',{textContent:k+' '}));
  if(k=='type')box.append(el('select',{onchange:set},...['overview','cards','pair','steps','gallery','outcome'].map(x=>el('option',{textContent:x,selected:x==v}))));
  else{const inp=el('input',{value:v,oninput:set,type:/^#/.test(v)?'color':'text'});box.append(inp);
-  if(['image','photo','logo','resume','src'].includes(k))box.append(el('input',{type:'file',accept:k=='resume'?'.pdf':'image/*',onchange:async e=>{const f=e.target.files[0];if(!f)return;const p='uploads/'+Date.now()+'-'+f.name.replace(/[^\w.]/g,'_');files[p]=await b64(f);o[k]=inp.value=p}}))}
+  if(['image','photo','logo','resume','src','icon'].includes(k))box.append(el('input',{type:'file',accept:k=='resume'?'.pdf':'image/*',onchange:async e=>{const f=e.target.files[0];if(!f)return;const p='uploads/'+Date.now()+'-'+f.name.replace(/[^\w.]/g,'_');files[p]=await b64(f);o[k]=inp.value=p}}))}
  return box}
 function edit(){$('login').hidden=true;const msg=el('p',{role:'status'});
  $('ed').replaceChildren(...Object.keys(C).map(k=>field(C,k)),el('button',{textContent:'Publish changes',onclick:async()=>{try{msg.textContent='Publishing…';
@@ -27,5 +27,5 @@ function edit(){$('login').hidden=true;const msg=el('p',{role:'status'});
   for(const p in files){await put(p,files[p]);delete files[p]}await put('content.js',await b64(new Blob(['window.CONTENT='+JSON.stringify(C)])));await put('content.json',await b64(new Blob([JSON.stringify(C,null,1)])));msg.textContent='Published. The site updates in a minute or two.'}catch(e){msg.textContent='Not published: '+e.message}}}),msg)}
 $('in').onclick=async()=>{try{base='https://api.github.com/repos/'+$('repo').value.trim();H={Authorization:'Bearer '+$('tok').value.trim()};
  if(!(await api('')).permissions?.push)throw Error('No write access.');
- const f=await api('/contents/content.json');C=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));C.aboutPage??=structuredClone(ABOUT);edit()}catch(e){alert('Sign in failed: '+e.message)}};
+ const f=await api('/contents/content.json');C=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));C.aboutPage??=structuredClone(ABOUT);C.aboutPage.skills.forEach(s=>delete s.level);edit()}catch(e){alert('Sign in failed: '+e.message)}};
 </script>
