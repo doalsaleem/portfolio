@@ -752,16 +752,16 @@
    "icon": "●",
    "image": "",
    "title": {
-    "en": "[Project 3]",
-    "ar": "[المشروع 3]"
+    "en": "Gaming Tournament Landing Page",
+    "ar": "صفحة تعريفية لبطولة ألعاب إلكترونية"
    },
    "summary": {
-    "en": "[One-line summary]",
-    "ar": "[وصف مختصر]"
+    "en": "Designing an interactive tournament overview page that presents competition details, event stages, and prizes, while providing clear options to find a team or register an existing one across web and mobile.",
+    "ar": "تصميم صفحة تعريفية تفاعلية لبطولة ألعاب إلكترونية، تعرض تفاصيل المنافسة ومراحلها والجوائز، وتوفر خيارات واضحة للبحث عن فريق أو تسجيل فريق للمشاركة، مع تجربة متجاوبة للويب والجوال."
    },
    "tag": {
-    "en": "[Category]",
-    "ar": "[التصنيف]"
+    "en": "Play . Compete . Claim Victory",
+    "ar": "العب . نافس . وحقق النصر"
    },
    "sections": [
     {
@@ -771,12 +771,12 @@
       "ar": "نظرة عامة"
      },
      "title": {
-      "en": "[Overview heading]",
-      "ar": "[عنوان: نظرة عامة]"
+      "en": "An All-in-One Experience for Esports Participation",
+      "ar": "تجربة متكاملة للمشاركة في المنافسات الإلكترونية"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The project aims to provide a comprehensive digital experience for players interested in joining an esports tournament. The landing page brings together event information, competition timelines, team-finding and registration options, prizes, and FAQs, making it easier for players to explore and participate.",
+      "ar": "يهدف المشروع إلى تقديم تجربة رقمية متكاملة للاعبين الراغبين في المشاركة في بطولة ألعاب إلكترونية، من خلال صفحة تجمع معلومات الحدث، ومواعيد المنافسات، وخيارات تكوين الفرق والتسجيل، والجوائز، والأسئلة الشائعة؛ لتسهيل الوصول إلى المعلومات والانتقال إلى المشاركة."
      },
      "items": [
       {
