@@ -1807,16 +1807,16 @@
    {
     "icon": "✦",
     "title": {
-     "en": "[Community]",
-     "ar": "[المجتمع]"
+     "en": "Customer Experience Hackathon",
+     "ar": "هاكاثون تجربة العميل"
     },
     "role": {
-     "en": "[Your role]",
-     "ar": "[دورك]"
+     "en": "Participant",
+     "ar": "مشاركة"
     },
     "text": {
-     "en": "[Add details]",
-     "ar": "[أضف التفاصيل]"
+     "en": "Participated in a challenge focused on identifying issues faced by platform users and developing innovative solutions and improvement ideas to address pain points and enhance the overall user experience.",
+     "ar": "المشاركة في تحدٍ يركز على تحديد المشكلات والتحديات التي يواجهها مستخدمو المنصة، والعمل على ابتكار حلول ومقترحات تطويرية تعالج نقاط الضعف وتحسن تجربة المستخدم."
     },
     "tags": [
      {
