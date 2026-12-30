@@ -1498,8 +1498,8 @@
    }
   ],
   "process": {
-   "en": "[Introduce your design process]",
-   "ar": "[عرّف بمنهجيتك في التصميم]"
+   "en": "Understand before solving, analyze before deciding, and validate after implementation.",
+   "ar": "الفهم قبل الحل، والتحليل قبل القرار، والتحقق بعد التنفيذ."
   },
   "steps": [
    {
