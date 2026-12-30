@@ -1815,6 +1815,35 @@
     },
     "tags": [
      {
+      "en": "Customer Experience",
+      "ar": "تجربة العميل"
+     },
+     {
+      "en": "Problem Solving",
+      "ar": "حل المشكلات"
+     },
+     {
+      "en": "Digital Platforms",
+      "ar": "- المنصات الرقمية"
+     }
+    ]
+   },
+   {
+    "icon": "✦",
+    "title": {
+     "en": "[Community]",
+     "ar": "[المجتمع]"
+    },
+    "role": {
+     "en": "[Your role]",
+     "ar": "[دورك]"
+    },
+    "text": {
+     "en": "[Add details]",
+     "ar": "[أضف التفاصيل]"
+    },
+    "tags": [
+     {
       "en": "[Tag]",
       "ar": "[وسم]"
      }
