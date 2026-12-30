@@ -1735,12 +1735,12 @@
   "education": [
    {
     "title": {
-     "en": "[Degree or certificate]",
-     "ar": "[المؤهل أو الشهادة]"
+     "en": "B.Sc. in Computer Science",
+     "ar": "بكالوريوس علوم الحاسب"
     },
     "meta": {
-     "en": "[Institution · year]",
-     "ar": "[الجهة · السنة]"
+     "en": "Shaqra University · Graduated 2024",
+     "ar": "جامعة شقراء . دفعة 2024"
     },
     "text": {
      "en": "[Add details]",
