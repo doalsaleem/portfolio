@@ -1245,32 +1245,42 @@
       "ar": "قرارات التصميم"
      },
      "title": {
-      "en": "Exploring the Fusion of Two Distinct Identities",
-      "ar": "استكشاف تقاطع هويتين مختلفتين"
+      "en": "Balancing Two Distinct Visual Identities",
+      "ar": "تحقيق التوازن بين هويتين مختلفتين"
      },
      "text": {
-      "en": "The concept explores how two distinct identities can come together: the banking character of Al Rajhi's app and LEGO's creative visual identity. The goal is to create a unified interface that preserves clarity and functionality while introducing a distinctive and unconventional visual style.",
-      "ar": "تقوم فكرة المشروع على استكشاف كيفية دمج هويتين مختلفتين؛ الطابع المصرفي لتطبيق الراجحي والهوية البصرية الإبداعية لشركة LEGO، في واجهة واحدة تحافظ على وضوح التصميم ووظيفته، مع إضافة طابع بصري مختلف وغير تقليدي."
+      "en": "The design decisions focused on balancing the banking identity with the creative visual language, allowing LEGO-inspired elements to stand out without compromising interface structure or content readability.",
+      "ar": "تركزت القرارات التصميمية على تحقيق توازن بين الهوية المصرفية والهوية الإبداعية، بحيث تظهر عناصر LEGO بوضوح دون التأثير على تنظيم الواجهة وسهولة قراءة محتواها."
      },
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Interface Clarity",
+        "ar": "الحفاظ على وضوح الواجهة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Maintaining clear information and banking elements without allowing the visual style to compromise readability.",
+        "ar": "مراعاة وضوح المعلومات والعناصر المصرفية وعدم السماح للطابع البصري بالتأثير على سهولة قراءة الواجهة."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Creative Visual Expression",
+        "ar": "توظيف الهوية الإبداعية"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Exploring LEGO-inspired visual elements to introduce a distinctive and playful character to the interface.",
+        "ar": "استكشاف استخدام العناصر البصرية المستوحاة من LEGO لإضافة طابع مرح ومميز للواجهة."
+       }
+      },
+      {
+       "title": {
+        "en": "Visual Balance",
+        "ar": "التوازن البصري"
+       },
+       "text": {
+        "en": "Creating visual harmony between banking elements and the introduced identity within a cohesive composition.",
+        "ar": "تحقيق انسجام بين العناصر المصرفية وعناصر الهوية الجديدة ضمن تكوين بصري متناسق."
        }
       }
      ],
