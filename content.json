@@ -1001,20 +1001,20 @@
    ]
   },
   {
-   "id": "project-4",
+   "id": "Brand Fusion",
    "icon": "▲",
    "image": "",
    "prototype": "",
    "title": {
-    "en": "[Project 4]",
-    "ar": "[المشروع 4]"
+    "en": "Brand Fusion",
+    "ar": "دمج الهويات"
    },
    "summary": {
-    "en": "[One-line summary]",
-    "ar": "[وصف مختصر]"
+    "en": "A creative exploration combining Al Rajhi's banking identity with LEGO's playful visual language in a distinctive interface design.",
+    "ar": "استكشاف إبداعي لدمج الهوية المصرفية لتطبيق الراجحي مع الطابع المرح لهوية LEGO في تصميم واجهة مميزة."
    },
    "tag": {
-    "en": "[Category]",
+    "en": "Banking & Visual Design",
     "ar": "[التصنيف]"
    },
    "sections": [
@@ -1025,12 +1025,12 @@
       "ar": "نظرة عامة"
      },
      "title": {
-      "en": "[Overview heading]",
-      "ar": "[عنوان: نظرة عامة]"
+      "en": "A Design Concept Inspired by Two Identities",
+      "ar": "تجربة تصميم مستوحاة من هويتين"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "A conceptual UI design project exploring the fusion of two distinct identities within a single interface. It reimagines a screen from Al Rajhi's banking app through a LEGO-inspired visual direction, balancing the functional character of banking with a playful visual language while maintaining interface clarity and consistency.",
+      "ar": "مشروع تصميم مفاهيمي يستكشف دمج هويتين مختلفتين في واجهة واحدة، من خلال إعادة تصور شاشة من تطبيق الراجحي بأسلوب مستوحى من LEGO. يركز المشروع على المزج بين الطابع المصرفي والهوية البصرية المرحة، مع الحفاظ على وضوح الواجهة وتناسق عناصرها."
      },
      "items": [
       {
@@ -1039,18 +1039,18 @@
         "ar": "المنصة"
        },
        "text": {
-        "en": "[Add details]",
+        "en": "Mobile App",
         "ar": "[أضف التفاصيل]"
        }
       },
       {
        "title": {
-        "en": "Timeline",
+        "en": "Scope",
         "ar": "المدة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Single Screen",
+        "ar": "شاشة واحدة"
        }
       }
      ],
