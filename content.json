@@ -1293,15 +1293,23 @@
       "ar": "الشاشات"
      },
      "title": {
-      "en": "[Screens heading]",
-      "ar": "[عنوان: الشاشات]"
+      "en": "One Interface, Two Distinct Identities",
+      "ar": "واجهة واحدة بهويتين مختلفتين"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The final design showcases a visual concept that combines LEGO's identity with the Al Rajhi banking interface through a single screen, exploring how a creative visual language can be introduced into a clear and cohesive banking experience.",
+      "ar": "يعرض التصميم النهائي التصور البصري لدمج هوية LEGO مع واجهة تطبيق الراجحي، من خلال شاشة واحدة تستكشف إمكانيات توظيف الهوية الإبداعية ضمن تجربة مصرفية واضحة ومتناسقة."
      },
      "items": [],
-     "images": []
+     "images": [
+      {
+       "src": "uploads/1798683339108-shot_1x__13_.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      }
+     ]
     },
     {
      "type": "outcome",
