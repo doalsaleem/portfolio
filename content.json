@@ -1040,13 +1040,13 @@
        },
        "text": {
         "en": "Mobile App",
-        "ar": "[أضف التفاصيل]"
+        "ar": "تطبيق جوال "
        }
       },
       {
        "title": {
         "en": "Scope",
-        "ar": "المدة"
+        "ar": "مجال المشروع"
        },
        "text": {
         "en": "Single Screen",
