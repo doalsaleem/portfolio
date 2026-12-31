@@ -469,4 +469,4 @@ window.ABOUT={
 window.filled=v=>{const s=String((v&&typeof v=='object'?v.en||v.ar:v)||'').trim();return !!s&&!s.startsWith('[')};
 window.newSections=()=>[sec('snapshot',t('Project snapshot','لمحة عن المشروع'),[['Category','التصنيف'],['My role','دوري'],['Tools','الأدوات']].map(n=>({title:t(...n),text:t()}))),sec('story',t('The story','القصة')),sec('gallery',t('Visual showcase','العرض المرئي')),sec('outcome',t('Outcome','النتيجة'))];
 window.upgrade=C=>C.projects.forEach((p,i)=>{if(p.prototype!==undefined)return;C.projects[i]=p=Object.assign({id:p.id,icon:p.icon,image:p.image,prototype:''},p);
- if(!p.sections.some(s=>filled(s.title)||filled(s.text)||s.images.length||s.items.some(x=>filled(x.text))))p.sections=newSections()})})();
+})})();

@@ -85,3 +85,7 @@ small{color:var(--mute);display:block;margin-bottom:.5rem}.say{max-width:760px;m
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem 1.4rem;align-items:start}.compare figure{text-align:center}.compare img{width:100%;height:auto;max-height:520px;object-fit:contain;margin-top:.7rem}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem}.pager .btn{font-size:.85rem;padding:.55rem 1.1rem}
 @media(max-width:760px){.row .vis,.row .vis.has{height:220px}.row .vis.has img{max-height:220px}.shots figure.wide{flex-basis:100%}.compare{grid-template-columns:1fr}}
+/* v7 */
+.phero.has{grid-template-columns:1fr 1fr}.phero:not(.has){grid-template-columns:1fr}.hero-shot{display:block;margin:auto;max-height:440px}.phero h1{margin:.8rem 0 1.8rem}.phero .btns{margin-top:1.4rem}
+.card.row{padding:1.1rem 1.6rem;gap:1.6rem;grid-template-columns:1.2fr 1fr}.card.row h3{font-size:clamp(1.3rem,2vw,1.7rem);margin:.5rem 0 .9rem}.row .vis,.row .vis.has{height:220px}.row .vis.has img{max-height:220px}
+@media(max-width:760px){.phero.has,.card.row{grid-template-columns:1fr}.row .vis,.row .vis.has{height:190px}.row .vis.has img{max-height:190px}}
