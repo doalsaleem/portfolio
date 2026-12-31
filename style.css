@@ -89,3 +89,12 @@ small{color:var(--mute);display:block;margin-bottom:.5rem}.say{max-width:760px;m
 .phero.has{grid-template-columns:1fr 1fr}.phero:not(.has){grid-template-columns:1fr}.hero-shot{display:block;margin:auto;max-height:440px}.phero h1{margin:.8rem 0 1.8rem}.phero .btns{margin-top:1.4rem}
 .card.row{padding:1.1rem 1.6rem;gap:1.6rem;grid-template-columns:1.2fr 1fr}.card.row h3{font-size:clamp(1.3rem,2vw,1.7rem);margin:.5rem 0 .9rem}.row .vis,.row .vis.has{height:220px}.row .vis.has img{max-height:220px}
 @media(max-width:760px){.phero.has,.card.row{grid-template-columns:1fr}.row .vis,.row .vis.has{height:190px}.row .vis.has img{max-height:190px}}
+/* background choices */
+body:before,body:after{--c:color-mix(in srgb,var(--text) 15%,transparent);background:radial-gradient(var(--c) 1.2px,transparent 1.7px) 0 0/26px 26px}
+body:after{--c:var(--accent)}
+body[data-bg=grid]:before,body[data-bg=grid]:after{background:linear-gradient(180deg,var(--c) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,var(--c) 1px,transparent 1px) 0 0/40px 40px}
+body[data-bg=blueprint]:before,body[data-bg=blueprint]:after{background:linear-gradient(180deg,var(--c) 1px,transparent 1px) 0 0/120px 120px,linear-gradient(90deg,var(--c) 1px,transparent 1px) 0 0/120px 120px,radial-gradient(var(--c) 1px,transparent 1.5px) 0 0/20px 20px}
+body[data-bg=lines]:before,body[data-bg=lines]:after{background:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 18px)}
+body[data-bg=rings]:before,body[data-bg=rings]:after{background:repeating-radial-gradient(circle at 100% 0,transparent 0 56px,var(--c) 56px 57px)}
+body[data-bg=glow]:before,body[data-bg=glow]:after{background:none}
+body[data-bg=glow]:after{background:color-mix(in srgb,var(--accent) 22%,transparent)}
