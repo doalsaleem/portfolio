@@ -98,3 +98,9 @@ body[data-bg=lines]:before,body[data-bg=lines]:after{background:repeating-linear
 body[data-bg=rings]:before,body[data-bg=rings]:after{background:repeating-radial-gradient(circle at 100% 0,transparent 0 56px,var(--c) 56px 57px)}
 body[data-bg=glow]:before,body[data-bg=glow]:after{background:none}
 body[data-bg=glow]:after{background:color-mix(in srgb,var(--accent) 22%,transparent)}
+/* extra backgrounds */
+.deco{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;color:color-mix(in srgb,var(--accent) 38%,transparent)}.deco svg{width:100%;height:100%}
+.cur{position:absolute;font-style:normal;font-size:1.5rem;rotate:0deg;color:var(--accent);animation:drift ease-in-out infinite;opacity:.65}.cur b{display:block;margin-left:14px;font:600 .75rem Inter,sans-serif;background:currentColor;border-radius:99px;padding:.2rem .7rem;width:max-content}.cur b{color:#17101c;background:var(--accent)}.cur.c1 b{background:#8fd8ff}.cur.c1{color:#8fd8ff}.cur.c2 b{background:#ff9ec4}.cur.c2{color:#ff9ec4}
+@keyframes drift{33%{translate:40px -30px}66%{translate:-30px 25px}}
+.au{position:absolute;width:55vw;height:45vh;border-radius:50%;filter:blur(90px);opacity:.45;background:var(--accent);left:-10vw;top:5vh;animation:drift 14s ease-in-out infinite}.au:nth-child(2){background:var(--secondary);left:55vw;top:20vh;opacity:.8;animation-duration:19s}.au:nth-child(3){background:var(--primary);left:20vw;top:60vh;opacity:.9;animation-duration:23s}
+body[data-bg=aurora]:before,body[data-bg=aurora]:after{background:none}

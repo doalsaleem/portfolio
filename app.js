@@ -5,7 +5,8 @@ upgrade(C);
 let lang='en';try{lang=localStorage.lang||'en'}catch{}
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
 const L=v=>esc(v&&typeof v=='object'?v[lang]||v.en:v),U=k=>L(C.ui[k]),arw='<b class="arw">→</b>';
-for(const k in C.theme)document.documentElement.style.setProperty('--'+k,C.theme[k]);
+const pv=window.PALETTES?.[new URLSearchParams(location.search).get('pal')-1];
+for(const [k,v] of Object.entries({...C.theme,...pv?.c}))document.documentElement.style.setProperty('--'+k,v);
 const ic=v=>/\.(png|jpe?g|gif|webp|svg)$/i.test(v)?`<img src="${esc(v)}" alt="">`:esc(v);
 const dl='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>';
 const url=p=>'project.html?id='+encodeURIComponent(p.id);
@@ -49,6 +50,12 @@ async function trim(img){const u=img.getAttribute('src');try{cache[u]??=(async()
  if(r<=l)return u;const W=(r-l+1)/k,H=(b-t+1)/k;c.width=W;c.height=H;x.drawImage(im,l/k,t/k,W,H,0,0,W,H);return c.toDataURL()})();img.onload=()=>img.closest('figure')?.classList.toggle('wide',img.naturalWidth>img.naturalHeight);img.src=await cache[u]}catch{}}
 const wa=()=>{let n=String(S.whatsapp||'').replace(/\D/g,'').replace(/^00/,'');if(/^05\d{8}$/.test(n))n='966'+n.slice(1);const t=lang=='ar'?'واتساب':'WhatsApp';
  return n?`<a class="social" href="https://wa.me/${n}" target="_blank" rel="noopener">${t} <bdi dir="ltr">${esc(S.whatsapp)}</bdi></a>`:`<span class="social" style="opacity:.45">${t}</span>`};
+const deco=()=>{const b=document.body.dataset.bg,wrap=h=>`<div class="deco" aria-hidden="true">${h}</div>`,svg=h=>wrap(`<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1.5">${h}</svg>`);
+ if(b=='cursors')return wrap([['UX',6,24],['UI',86,18],['Research',80,66],['Prototype',9,74],['User',48,88]].map(([n,x,y],i)=>`<i class="cur c${i%3}" style="left:${x}%;top:${y}%;animation-duration:${9+i*2}s">➤<b>${n}</b></i>`).join(''));
+ if(b=='bezier'){const pt=(x,y)=>`<rect x="${x-5}" y="${y-5}" width="10" height="10" fill="currentColor"/>`,h=(x,y,dx,dy)=>`<path d="M${x-dx} ${y-dy}L${x+dx} ${y+dy}" stroke-dasharray="4 4"/><circle cx="${x-dx}" cy="${y-dy}" r="5"/><circle cx="${x+dx}" cy="${y+dy}" r="5"/>`+pt(x,y);
+  return svg(`<path d="M-20 200C180 60 260 340 460 210S820 40 1220 180M-20 660C220 520 420 780 700 620S1040 520 1220 640"/>`+h(460,210,110,-70)+h(160,161,90,20)+h(700,620,120,-72)+h(1000,110,90,-20))}
+ if(b=='wireframe')return svg(`<rect x="40" y="120" width="150" height="300" rx="24"/><path d="M60 160h80M60 190h110M60 330h110M60 360h70"/><rect x="60" y="215" width="110" height="90" rx="8"/><rect x="980" y="90" width="190" height="130" rx="10"/><path d="M980 120h190M1000 150h120M1000 175h90"/><rect x="960" y="480" width="200" height="220" rx="14"/><circle cx="1000" cy="520" r="20"/><path d="M1035 512h90M1035 532h60M980 580h160M980 610h130"/><rect x="80" y="560" width="220" height="140" rx="10"/><path d="M80 560l220 140M300 560L80 700"/>`);
+ if(b=='aurora')return wrap('<i class="au"></i><i class="au"></i><i class="au"></i>');return ''};
 function render(){
  document.body.dataset.bg=new URLSearchParams(location.search).get('bg')||C.theme.pattern||'dots';
  document.documentElement.lang=lang;document.documentElement.dir=lang=='ar'?'rtl':'ltr';
@@ -60,7 +67,7 @@ function render(){
  else{const a=P[(i-1+P.length)%P.length],b=P[(i+1)%P.length];
   m=`<main class="case"><header class="phero ${p.image?'has':''}"><div><a class="crumb" href="index.html#work"><b class="arw">←</b> ${U('work')}</a><div class="pills"><span class="pill">${num(i)}</span><span class="pill">${L(p.tag)}</span></div><h1>${L(p.title)}</h1><p>${L(p.summary)}</p>${p.prototype?`<div class="btns">${proto(p)}</div>`:''}</div>${p.image?`<img class="hero-shot" data-trim src="${esc(p.image)}" alt="">`:''}</header>${body(p)}<div class="pager">${[[a,'prev'],[b,'next']].map(([q,k])=>`<a class="btn ghost" href="${url(q)}" title="${L(q.title)}">${k=='prev'?'<b class="arw">←</b> ':''}${U(k)}${k=='next'?' <b class="arw">→</b>':''}</a>`).join('')}</div></main>`}
  document.title=(p?L(p.title)+' — ':'')+L(S.name);
- document.body.innerHTML=`<nav><a class="logo" href="index.html">${S.logo?`<img src="${esc(S.logo)}" alt="">`:'✦'}</a><div class="acts">${page=='home'?'':`<a class="navl" href="index.html">${U('home')}</a>`}<a href="about.html">${U('about')}</a><button class="lang">${lang=='en'?'العربية':'English'}</button><a class="btn" href="${esc(S.resume)||'#'}" download>${dl}${U('resume')}</a></div></nav>${m}<footer><span class="eye">${U('touch')}</span><h2>${U('cta')}</h2><a class="btn" href="mailto:${esc(S.email)}">${U('hello')} ${arw}</a><div class="bar"><span>${L(S.name)}</span><div><a class="social" href="${esc(S.linkedin)}">LinkedIn</a>${wa()}<a class="social" href="mailto:${esc(S.email)}">${U('email')}</a></div><a href="#" onclick="scrollTo(0,0);return false">${U('top')}</a></div><p>© ${new Date().getFullYear()} ${L(S.name)}</p></footer>`;
+ document.body.innerHTML=deco()+`<nav><a class="logo" href="index.html">${S.logo?`<img src="${esc(S.logo)}" alt="">`:'✦'}</a><div class="acts">${page=='home'?'':`<a class="navl" href="index.html">${U('home')}</a>`}<a href="about.html">${U('about')}</a><button class="lang">${lang=='en'?'العربية':'English'}</button><a class="btn" href="${esc(S.resume)||'#'}" download>${dl}${U('resume')}</a></div></nav>${m}<footer><span class="eye">${U('touch')}</span><h2>${U('cta')}</h2><a class="btn" href="mailto:${esc(S.email)}">${U('hello')} ${arw}</a><div class="bar"><span>${L(S.name)}</span><div><a class="social" href="${esc(S.linkedin)}">LinkedIn</a>${wa()}<a class="social" href="mailto:${esc(S.email)}">${U('email')}</a></div><a href="#" onclick="scrollTo(0,0);return false">${U('top')}</a></div><p>© ${new Date().getFullYear()} ${L(S.name)}</p></footer>`;
  document.querySelectorAll('img[data-trim]').forEach(trim);
  document.querySelector('.lang').onclick=()=>{lang=lang=='en'?'ar':'en';try{localStorage.lang=lang}catch{}render()};
 }

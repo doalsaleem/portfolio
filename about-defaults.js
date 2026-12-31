@@ -470,3 +470,22 @@ window.filled=v=>{const s=String((v&&typeof v=='object'?v.en||v.ar:v)||'').trim(
 window.newSections=()=>[sec('snapshot',t('Project snapshot','لمحة عن المشروع'),[['Category','التصنيف'],['My role','دوري'],['Tools','الأدوات']].map(n=>({title:t(...n),text:t()}))),sec('story',t('The story','القصة')),sec('gallery',t('Visual showcase','العرض المرئي')),sec('outcome',t('Outcome','النتيجة'))];
 window.upgrade=C=>(C.theme.pattern??='dots',C.site.whatsapp??='',delete C.site.github,0)||C.projects.forEach((p,i)=>{if(p.prototype!==undefined)return;C.projects[i]=p=Object.assign({id:p.id,icon:p.icon,image:p.image,prototype:''},p);
 })})();
+
+window.PALETTES=`بنفسجي (الحالي),2a1636,66417f,b5687a,ffc46b,ffdca3
+أزرق ليلي,0b1733,1e3a6e,3b6ea8,7dd3fc,bae6fd
+زمردي,08261f,14564a,2f8a72,a7f3a0,d1fbc9
+غابة دافئة,16241a,2f4a34,6b7f4a,f2d479,f8e7ab
+تركواز ومرجان,062a30,0f5561,1f8a8f,ffb4a2,ffd3c8
+توتي,2b0a24,6a1b4d,b23a6b,ffd1dc,ffe6ec
+عنابي وذهبي,2a0d12,64202d,9c4348,f4c76b,fadfa5
+قهوة,231713,4a2f27,8a5a44,f3d2a2,f9e5c8
+غروب,25123a,7a2e5f,c2603f,ffd166,ffe29a
+كحلي وخوخي,111936,273260,6b5b95,ffb38a,ffd0b5
+رمادي أنيق,16181d,2b303a,4b5563,e5c07b,f0d9aa
+أسود ونيون,0a0a0f,16161f,2a2a3d,c6ff4a,e0ff9e
+أسود ووردي,0d0a0f,21121f,4a1f3d,ff7ab6,ffb0d3
+ملكي,12103a,2e2a7a,5b4bc4,ffe066,fff0a8
+لافندر وسماوي,231d3f,4b3f7a,8573b5,c9f0ff,e3f8ff
+زيتي ورملي,1f2118,3f4430,757a52,f5e0b7,faeed4
+نعناعي ليلي,0c1f2b,164050,2d6b73,8ff0d0,c2f7e6
+مرجاني,1e1530,4a2a55,b04a5a,ffc2a1,ffdac6`.split('\n').map(r=>{const [name,...h]=r.split(','),[background,primary,secondary,accent,buttonHover]=h.map(x=>'#'+x);return {name,c:{background,primary,secondary,text:'#ffffff',accent,button:accent,buttonHover}}});
