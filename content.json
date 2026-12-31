@@ -1063,52 +1063,42 @@
       "ar": "دوري ومسؤولياتي"
      },
      "title": {
-      "en": "[My role heading]",
-      "ar": "[عنوان: دوري ومسؤولياتي]"
+      "en": "From Brand Exploration to a Unified Interface",
+      "ar": "من استكشاف الهوية إلى بناء واجهة موحدة"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "My role focused on exploring the visual elements of both identities, identifying their distinctive characteristics, and combining them into a single interface that balances banking clarity with LEGO's creative visual character.",
+      "ar": "ركز دوري على استكشاف العناصر البصرية للهويتين وتحليل الخصائص التي تميز كلًا منهما، ثم توظيفها في تصميم واجهة واحدة تجمع بين وضوح الواجهة المصرفية والطابع الإبداعي لهوية LEGO."
      },
      "items": [
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Visual Identity Exploration",
+        "ar": "استكشاف الهوية البصرية"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Exploring both visual identities and identifying elements that could be combined within a single design.",
+        "ar": "التعرف على الخصائص البصرية لكل هوية وتحديد العناصر التي يمكن دمجها ضمن تصميم واحد."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Brand Identity Fusion",
+        "ar": "دمج الهويتين"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Integrating LEGO-inspired visual elements into the Al Rajhi interface while preserving its core structure and clarity.",
+        "ar": "توظيف عناصر مستوحاة من هوية LEGO ضمن واجهة تطبيق الراجحي مع الحفاظ على وضوح البنية الأساسية."
        }
       },
       {
        "title": {
-        "en": "Title",
-        "ar": "العنوان"
+        "en": "Interface Design",
+        "ar": "تصميم الواجهة"
        },
        "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
-       }
-      },
-      {
-       "title": {
-        "en": "Title",
-        "ar": "العنوان"
-       },
-       "text": {
-        "en": "[Add details]",
-        "ar": "[أضف التفاصيل]"
+        "en": "Creating a visual screen concept that combines banking aesthetics with a creative style while maintaining visual hierarchy and consistency.",
+        "ar": "تطوير تصور بصري للشاشة يجمع بين الطابع المصرفي والأسلوب الإبداعي مع مراعاة التسلسل البصري وتناسق العناصر."
        }
       }
      ],
@@ -1255,12 +1245,12 @@
       "ar": "قرارات التصميم"
      },
      "title": {
-      "en": "[Design decisions heading]",
-      "ar": "[عنوان: قرارات التصميم]"
+      "en": "Exploring the Fusion of Two Distinct Identities",
+      "ar": "استكشاف تقاطع هويتين مختلفتين"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "The concept explores how two distinct identities can come together: the banking character of Al Rajhi's app and LEGO's creative visual identity. The goal is to create a unified interface that preserves clarity and functionality while introducing a distinctive and unconventional visual style.",
+      "ar": "تقوم فكرة المشروع على استكشاف كيفية دمج هويتين مختلفتين؛ الطابع المصرفي لتطبيق الراجحي والهوية البصرية الإبداعية لشركة LEGO، في واجهة واحدة تحافظ على وضوح التصميم ووظيفته، مع إضافة طابع بصري مختلف وغير تقليدي."
      },
      "items": [
       {
