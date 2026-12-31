@@ -956,15 +956,30 @@
       "ar": "الشاشات"
      },
      "title": {
-      "en": "[Screens heading]",
-      "ar": "[عنوان: الشاشات]"
+      "en": "From Page Planning to Design",
+      "ar": "من تخطيط الصفحة إلى تصميمها"
      },
      "text": {
-      "en": "[Add text]",
-      "ar": "[أضف النص]"
+      "en": "",
+      "ar": ""
      },
      "items": [],
-     "images": []
+     "images": [
+      {
+       "src": "uploads/1798677946275-shot_1x__11_.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      },
+      {
+       "src": "uploads/1798678106829-shot_1x__12_.png",
+       "caption": {
+        "en": "",
+        "ar": ""
+       }
+      }
+     ]
     },
     {
      "type": "outcome",
