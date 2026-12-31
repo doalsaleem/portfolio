@@ -129,6 +129,7 @@
    "id": "مدراج",
    "icon": "✦",
    "image": "uploads/1798657010516-shot_1x__4_.png",
+   "prototype": "",
    "title": {
     "en": "Midraj",
     "ar": "مدراج"
@@ -479,6 +480,7 @@
    "id": "Furas",
    "icon": "◆",
    "image": "uploads/1798657883697-shot_1x__6_.png",
+   "prototype": "",
    "title": {
     "en": "Furas Portal",
     "ar": "بوابة فرص الحكومية"
@@ -750,7 +752,8 @@
   {
    "id": "Gaming Tournament",
    "icon": "●",
-   "image": "",
+   "image": "uploads/1798677458673-shot_1x__11_.png",
+   "prototype": "",
    "title": {
     "en": "Gaming Tournament ",
     "ar": "بطولة ألعاب إلكترونية"
@@ -986,6 +989,7 @@
    "id": "project-4",
    "icon": "▲",
    "image": "",
+   "prototype": "",
    "title": {
     "en": "[Project 4]",
     "ar": "[المشروع 4]"
