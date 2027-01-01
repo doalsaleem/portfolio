@@ -1,12 +1,12 @@
 {
  "theme": {
-  "background": "#2a1636",
-  "primary": "#66417f",
-  "secondary": "#b5687a",
+  "background": "#062a30",
+  "primary": "#0f5561",
+  "secondary": "#1f8a8f",
   "text": "#ffffff",
-  "accent": "#ffc46b",
-  "button": "#ffc46b",
-  "buttonHover": "#ffdca3",
+  "accent": "#ffb4a2",
+  "button": "#ffb4a2",
+  "buttonHover": "#ffd3c8",
   "pattern": "blueprint"
  },
  "site": {
