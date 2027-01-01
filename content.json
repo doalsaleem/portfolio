@@ -4,9 +4,9 @@
   "primary": "#16161f",
   "secondary": "#2a2a3d",
   "text": "#ffffff",
-  "accent": "#c6ff4a",
-  "button": "#c6ff4a",
-  "buttonHover": "#e0ff9e",
+  "accent": "#b6256b",
+  "button": "#c74382",
+  "buttonHover": "#d9458c",
   "pattern": "cursors"
  },
  "site": {
