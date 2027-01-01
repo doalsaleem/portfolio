@@ -5,8 +5,8 @@
   "secondary": "#2a2a3d",
   "text": "#ffffff",
   "accent": "#b6256b",
-  "button": "#c74382",
-  "buttonHover": "#d9458c",
+  "button": "#e34a94",
+  "buttonHover": "#f750a0",
   "pattern": "cursors"
  },
  "site": {
