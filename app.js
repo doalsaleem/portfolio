@@ -13,7 +13,7 @@ const url=p=>'project.html?id='+encodeURIComponent(p.id);
 const vis=(p,i)=>p.image?`<div class="vis has"><img data-trim src="${esc(p.image)}" alt=""></div>`:`<div class="vis" style="--h:${i*47%160-60}deg"><span>${ic(p.icon)}</span></div>`;
 const face=`<div class="disc">${S.photo?`<img src="${esc(S.photo)}" alt="">`:'✦'}</div>`;
 const pills=`<div class="pills">${S.pills.map(x=>`<span class="pill">${L(x)}</span>`).join('')}</div>`;
-const about=(body,btn)=>`<section class="glass lift about">${face}<div><span class="eye">● ${L(S.badge)}</span><h2>${U('aboutMe')}</h2><p>${L(body)}</p>${pills}${btn?`<a class="btn" href="about.html">${U('story')} ${arw}</a>`:''}</div></section>`;
+const about=(body,btn)=>`<section class="glass lift about"><div><span class="eye">● ${L(S.badge)}</span><h2>${U('aboutMe')}</h2><p>${L(body)}</p>${pills}${btn?`<a class="btn" href="about.html">${U('story')} ${arw}</a>`:''}</div></section>`;
 const hasSec=s=>filled(s.text)||s.images.some(m=>m.src)||s.items.some(x=>filled(x.text));
 const num=i=>String(i+1).padStart(2,'0'),link=v=>esc(/^https?:/.test(v)?v:'https://'+v);
 const proto=p=>{const t=lang=='ar'?'البروتوتايب':'See prototype';return p.prototype?`<a class="btn ghost" href="${link(p.prototype)}" target="_blank" rel="noopener">${t}</a>`:`<span class="btn ghost off" aria-disabled="true">${t}</span>`};
@@ -35,8 +35,8 @@ function story(){const A=C.aboutPage||window.ABOUT,H=A.headings,pill=x=>`<span c
  const box=(c,h)=>`<div class="glass lift ${c}">${h}</div>`,sec=(k,a,c,f,top='',end='')=>a.length?`<section class="block"><h2 class="sh">${L(H[k])}</h2>${top}<div class="${c}">${a.map(f).join('')}</div>${end}</section>`:'';
  const strip=(a,f)=>a.length?`<div class="glass strip">${a.map(f).join('')}</div>`:'';
  const cv=`<a class="btn" href="${esc(S.resume)||'#'}" download>${dl}${U('resume')}</a>`;
- return `<main class="case story"><header class="hero"><h1>${L(S.name)}</h1><div class="pills">${A.tags.map(pill).join('')}</div><p>${L(S.role)}</p><div class="ctas">${cv}<a class="social" href="mailto:${esc(S.email)}">${U('touch')}</a></div></header>
- <section class="intro">${box('who',face+`<span class="pill">● ${L(S.badge)}</span>`)}${box('',`<h2>${L(A.lead)}</h2><p>${L(S.story)}</p><div class="facts">${A.facts.map(x=>`<div><span class="eye">${L(x.label)}</span><p>${L(x.text)}</p></div>`).join('')}</div>`)}</section>`
+ return `<main class="case story"><header class="hero">${filled(S.badge)?`<span class="pill status">● ${L(S.badge)}</span>`:''}<h1>${L(S.name)}</h1><div class="pills">${A.tags.map(pill).join('')}</div><p>${L(S.role)}</p><div class="ctas">${cv}<a class="social" href="mailto:${esc(S.email)}">${U('touch')}</a></div></header>
+ <section class="intro">${box('',`<h2>${L(A.lead)}</h2><p>${L(S.story)}</p><div class="facts">${A.facts.map(x=>`<div><span class="eye">${L(x.label)}</span><p>${L(x.text)}</p></div>`).join('')}</div>`)}</section>`
  +sec('how',A.steps,'grid flow',(x,i)=>box('step',`<b class="node">${i+1}</b><span class="ico">${ic(x.icon)}</span><h3>${L(x.title)}</h3><p>${L(x.text)}</p><p class="q">${L(x.quote)}</p>`),`<p>${L(A.process)}</p>`,strip(A.principles,x=>`<div><h2>${L(x.value)}</h2><h3>${L(x.title)}</h3><p>${L(x.text)}</p></div>`))
  +sec('skills',A.skills,'grid skills',x=>box('',`<span class="ico">${ic(x.icon)}</span><h3>${L(x.name)}</h3>`))
  +sec('exp',A.experience,'spine',x=>box('',`<span class="eye">${L(x.label)}</span><h3>${L(x.title)}</h3><small>${L(x.meta)}</small><p>${L(x.text)}</p>`))

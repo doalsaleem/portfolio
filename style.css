@@ -104,3 +104,5 @@ body[data-bg=glow]:after{background:color-mix(in srgb,var(--accent) 22%,transpar
 @keyframes drift{33%{translate:40px -30px}66%{translate:-30px 25px}}
 .au{position:absolute;width:55vw;height:45vh;border-radius:50%;filter:blur(90px);opacity:.45;background:var(--accent);left:-10vw;top:5vh;animation:drift 14s ease-in-out infinite}.au:nth-child(2){background:var(--secondary);left:55vw;top:20vh;opacity:.8;animation-duration:19s}.au:nth-child(3){background:var(--primary);left:20vw;top:60vh;opacity:.9;animation-duration:23s}
 body[data-bg=aurora]:before,body[data-bg=aurora]:after{background:none}
+/* no portrait */
+.about>div{width:100%}.intro{grid-template-columns:1fr}.status{display:inline-block;margin-bottom:1rem;font-size:.85rem;padding:.4rem 1rem}
